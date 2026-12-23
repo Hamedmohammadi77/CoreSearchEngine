@@ -1,0 +1,115 @@
+{
+  "started_at": "2026-12-23T07:30:21.675927+00:00",
+  "finished_at": "2026-12-23T07:30:36.051615+00:00",
+  "elapsed_seconds": 14.38,
+  "interrupted": false,
+  "dry_run": false,
+  "resume": false,
+  "api_version": "2026-03-10",
+  "target_total": 12,
+  "total_collected": 12,
+  "newly_saved_this_run": 12,
+  "topic_breakdown": {
+    "godot": 6,
+    "unity": 6
+  },
+  "language_breakdown": {
+    "C#": 3,
+    "C++": 2,
+    "GDScript": 2,
+    "Python": 2,
+    "Go": 1,
+    "JavaScript": 1,
+    "Shell": 1
+  },
+  "skip_reasons": {
+    "awesome_list": 4,
+    "duplicate_repo_id": 3
+  },
+  "search_stats": {
+    "search_pages_fetched": 2,
+    "candidates_discovered": 21,
+    "incomplete_results_count": 0
+  },
+  "client_stats": {
+    "requests_made": 15,
+    "retries_performed": 0,
+    "rate_limit_waits": 0,
+    "total_wait_seconds": 0.0,
+    "errors_by_status": {}
+  },
+  "dataset_sha256": "58bb0b464730f9478724ab4f97fcfc84dac44fd7daed083288a469d82caa1fcf",
+  "integrity_check": {
+    "ok": true,
+    "total_rows": 12,
+    "duplicate_repo_ids": 0,
+    "null_or_empty_readme": 0,
+    "missing_required_metadata": 0
+  },
+  "config_summary": {
+    "target_total": 12,
+    "api_base_url": "https://api.github.com",
+    "api_version": "2026-03-10",
+    "has_github_token": true,
+    "min_stars": 31,
+    "min_readme_chars": 300,
+    "min_readme_words": 50,
+    "max_readme_bytes": 1048576,
+    "primary_topics": [
+      {
+        "key": "unity",
+        "query": "topic:unity stars:>30 fork:false archived:false",
+        "quota": 450
+      },
+      {
+        "key": "godot",
+        "query": "topic:godot stars:>30 fork:false archived:false",
+        "quota": 350
+      },
+      {
+        "key": "unreal-engine",
+        "query": "topic:unreal-engine stars:>30 fork:false archived:false",
+        "quota": 300
+      },
+      {
+        "key": "game-engine",
+        "query": "topic:game-engine stars:>30 fork:false archived:false",
+        "quota": 300
+      },
+      {
+        "key": "game-development",
+        "query": "topic:game-development stars:>30 fork:false archived:false",
+        "quota": 350
+      },
+      {
+        "key": "shaders",
+        "query": "topic:shaders stars:>30 fork:false archived:false",
+        "quota": 250
+      }
+    ],
+    "fallback_topics": [
+      {
+        "key": "ecs",
+        "query": "topic:ecs stars:>30 fork:false archived:false",
+        "quota": 250
+      },
+      {
+        "key": "bevy",
+        "query": "topic:bevy stars:>30 fork:false archived:false",
+        "quota": 250
+      },
+      {
+        "key": "sdl2",
+        "query": "topic:sdl2 stars:>30 fork:false archived:false",
+        "quota": 250
+      },
+      {
+        "key": "gamedev",
+        "query": "topic:gamedev stars:>30 fork:false archived:false",
+        "quota": 300
+      }
+    ],
+    "db_path": "data\\raw\\smoke_test.db",
+    "report_path": "data\\raw\\smoke_test_report.json"
+  }
+}

@@ -1,0 +1,1 @@
+"""Document processing package for CoreSearchEngine (Phase 3)."""

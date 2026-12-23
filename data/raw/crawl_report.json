@@ -1,0 +1,181 @@
+{
+  "started_at": "2026-12-23T07:31:01.105804+00:00",
+  "finished_at": "2026-12-23T07:52:00.560953+00:00",
+  "elapsed_seconds": 1259.46,
+  "interrupted": false,
+  "dry_run": false,
+  "resume": true,
+  "api_version": "2026-03-10",
+  "target_total": 2000,
+  "total_collected": 2000,
+  "newly_saved_this_run": 2000,
+  "topic_breakdown": {
+    "unity": 450,
+    "game-development": 350,
+    "godot": 350,
+    "game-engine": 300,
+    "unreal-engine": 300,
+    "shaders": 250
+  },
+  "language_breakdown": {
+    "C#": 487,
+    "C++": 443,
+    "GDScript": 207,
+    "Python": 123,
+    "Rust": 118,
+    "JavaScript": 106,
+    "TypeScript": 103,
+    "C": 83,
+    "Unknown": 60,
+    "Java": 36,
+    "ShaderLab": 27,
+    "Go": 23,
+    "GLSL": 22,
+    "Kotlin": 19,
+    "Swift": 19,
+    "HTML": 14,
+    "HLSL": 13,
+    "Lua": 10,
+    "Dart": 6,
+    "GDShader": 6,
+    "Haxe": 5,
+    "Shell": 5,
+    "Zig": 5,
+    "Batchfile": 3,
+    "CMake": 3,
+    "CSS": 3,
+    "Nim": 3,
+    "Assembly": 2,
+    "Clojure": 2,
+    "Dockerfile": 2,
+    "Haskell": 2,
+    "Mathematica": 2,
+    "Pascal": 2,
+    "PowerShell": 2,
+    "Roff": 2,
+    "SCSS": 2,
+    "Svelte": 2,
+    "TeX": 2,
+    "UnrealScript": 2,
+    "Cuda": 1,
+    "D": 1,
+    "Daslang": 1,
+    "Elixir": 1,
+    "Emacs Lisp": 1,
+    "Erlang": 1,
+    "GAP": 1,
+    "Janet": 1,
+    "Jupyter Notebook": 1,
+    "Just": 1,
+    "Luau": 1,
+    "Makefile": 1,
+    "Markdown": 1,
+    "Metal": 1,
+    "Objective-C++": 1,
+    "PHP": 1,
+    "Processing": 1,
+    "Ren'Py": 1,
+    "Rich Text Format": 1,
+    "Ruby": 1,
+    "Tree-sitter Query": 1,
+    "Vue": 1,
+    "eC": 1,
+    "reStructuredText": 1
+  },
+  "skip_reasons": {
+    "awesome_list": 87,
+    "duplicate_repo_id": 456,
+    "missing_readme": 5,
+    "non_english": 176,
+    "too_short": 100
+  },
+  "search_stats": {
+    "search_pages_fetched": 31,
+    "candidates_discovered": 2830,
+    "incomplete_results_count": 0
+  },
+  "client_stats": {
+    "requests_made": 2322,
+    "retries_performed": 3,
+    "rate_limit_waits": 0,
+    "total_wait_seconds": 0.0,
+    "errors_by_status": {
+      "404": 5,
+      "network_error": 3
+    }
+  },
+  "dataset_sha256": "719edf4cdec75fdf6d4f24fb717d7d72a74a09ac1558a6c9a7372e00dda80acc",
+  "integrity_check": {
+    "ok": true,
+    "total_rows": 2000,
+    "duplicate_repo_ids": 0,
+    "null_or_empty_readme": 0,
+    "missing_required_metadata": 0
+  },
+  "config_summary": {
+    "target_total": 2000,
+    "api_base_url": "https://api.github.com",
+    "api_version": "2026-03-10",
+    "has_github_token": true,
+    "min_stars": 31,
+    "min_readme_chars": 300,
+    "min_readme_words": 50,
+    "max_readme_bytes": 1048576,
+    "primary_topics": [
+      {
+        "key": "unity",
+        "query": "topic:unity stars:>30 fork:false archived:false",
+        "quota": 450
+      },
+      {
+        "key": "godot",
+        "query": "topic:godot stars:>30 fork:false archived:false",
+        "quota": 350
+      },
+      {
+        "key": "unreal-engine",
+        "query": "topic:unreal-engine stars:>30 fork:false archived:false",
+        "quota": 300
+      },
+      {
+        "key": "game-engine",
+        "query": "topic:game-engine stars:>30 fork:false archived:false",
+        "quota": 300
+      },
+      {
+        "key": "game-development",
+        "query": "topic:game-development stars:>30 fork:false archived:false",
+        "quota": 350
+      },
+      {
+        "key": "shaders",
+        "query": "topic:shaders stars:>30 fork:false archived:false",
+        "quota": 250
+      }
+    ],
+    "fallback_topics": [
+      {
+        "key": "ecs",
+        "query": "topic:ecs stars:>30 fork:false archived:false",
+        "quota": 250
+      },
+      {
+        "key": "bevy",
+        "query": "topic:bevy stars:>30 fork:false archived:false",
+        "quota": 250
+      },
+      {
+        "key": "sdl2",
+        "query": "topic:sdl2 stars:>30 fork:false archived:false",
+        "quota": 250
+      },
+      {
+        "key": "gamedev",
+        "query": "topic:gamedev stars:>30 fork:false archived:false",
+        "quota": 300
+      }
+    ],
+    "db_path": "data\\raw\\core_search.db",
+    "report_path": "data\\raw\\crawl_report.json"
+  }
+}

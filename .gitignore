@@ -1,0 +1,26 @@
+﻿# Secrets & local env
+.env
+.env.local
+*.pem
+*.key
+
+# Python & uv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Local databases & large raw dumps
+data/raw/*.db
+data/raw/*.db-journal
+data/raw/*.db-wal
+data/raw/*.db-shm
+data/processed/*.db
+*.sqlite3
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

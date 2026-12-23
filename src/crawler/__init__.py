@@ -1,0 +1,1 @@
+"""GitHub crawler package for CoreSearchEngine (Phase 2)."""
