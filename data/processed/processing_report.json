@@ -1,0 +1,201 @@
+{
+  "started_at": "2026-12-23T08:54:35.743255+00:00",
+  "finished_at": "2026-12-23T08:54:46.396274+00:00",
+  "elapsed_seconds": 10.65,
+  "dry_run": false,
+  "force": true,
+  "limit": null,
+  "total_read": 2000,
+  "total_succeeded": 2000,
+  "total_failed": 0,
+  "status_counts": {
+    "ok": 2000,
+    "too_short": 0,
+    "empty": 0
+  },
+  "flagged_documents": [],
+  "failed_documents": [],
+  "corpus_stats": {
+    "raw_char_count": {
+      "min": 396,
+      "max": 417156,
+      "avg": 9922.51
+    },
+    "cleaned_char_count": {
+      "min": 366,
+      "max": 279839,
+      "avg": 6191.73
+    },
+    "tokens_before_stopwords": {
+      "min": 59,
+      "max": 42963,
+      "avg": 967.82
+    },
+    "tokens_after_stopwords": {
+      "min": 35,
+      "max": 27931,
+      "avg": 596.34
+    },
+    "unique_vocabulary_size": 53100
+  },
+  "top_30_terms": [
+    {
+      "term": "game",
+      "count": 10383
+    },
+    {
+      "term": "project",
+      "count": 8039
+    },
+    {
+      "term": "engine",
+      "count": 7309
+    },
+    {
+      "term": "unity",
+      "count": 6072
+    },
+    {
+      "term": "code",
+      "count": 5702
+    },
+    {
+      "term": "godot",
+      "count": 5340
+    },
+    {
+      "term": "build",
+      "count": 4865
+    },
+    {
+      "term": "source",
+      "count": 3957
+    },
+    {
+      "term": "run",
+      "count": 3877
+    },
+    {
+      "term": "open",
+      "count": 3741
+    },
+    {
+      "term": "editor",
+      "count": 3711
+    },
+    {
+      "term": "support",
+      "count": 3681
+    },
+    {
+      "term": "file",
+      "count": 3550
+    },
+    {
+      "term": "unreal",
+      "count": 3526
+    },
+    {
+      "term": "version",
+      "count": 3429
+    },
+    {
+      "term": "data",
+      "count": 3264
+    },
+    {
+      "term": "add",
+      "count": 3167
+    },
+    {
+      "term": "system",
+      "count": 3163
+    },
+    {
+      "term": "shader",
+      "count": 3071
+    },
+    {
+      "term": "create",
+      "count": 3018
+    },
+    {
+      "term": "windows",
+      "count": 2963
+    },
+    {
+      "term": "example",
+      "count": 2958
+    },
+    {
+      "term": "set",
+      "count": 2939
+    },
+    {
+      "term": "plugin",
+      "count": 2929
+    },
+    {
+      "term": "new",
+      "count": 2905
+    },
+    {
+      "term": "development",
+      "count": 2802
+    },
+    {
+      "term": "install",
+      "count": 2780
+    },
+    {
+      "term": "files",
+      "count": 2766
+    },
+    {
+      "term": "license",
+      "count": 2756
+    },
+    {
+      "term": "3d",
+      "count": 2693
+    }
+  ],
+  "noise_term_check": {
+    "https": 52,
+    "http": 264,
+    "www": 5,
+    "img": 42,
+    "badge": 27,
+    "shields": 6,
+    "div": 16,
+    "br": 11,
+    "span": 63,
+    "href": 1,
+    "src": 359,
+    "png": 342,
+    "svg": 139,
+    "gif": 99
+  },
+  "integrity_check": {
+    "total_in_db": 2000,
+    "null_processed_text": 0,
+    "empty_raw_readme": 0
+  },
+  "config": {
+    "remove_code_blocks": true,
+    "keep_inline_code": true,
+    "remove_images_and_badges": true,
+    "strip_urls": true,
+    "keep_table_text": true,
+    "include_repo_name": true,
+    "include_description": true,
+    "include_topics": true,
+    "stopwords_path": "E:\\Project\\Bazyabi\\CoreSearchEngine\\src\\processing\\stopwords_en.txt",
+    "remove_stopwords": true,
+    "min_token_length": 1,
+    "drop_pure_numbers": true,
+    "min_processed_tokens": 20,
+    "db_path": "data\\raw\\core_search.db",
+    "report_path": "data\\processed\\processing_report.json"
+  }
+}

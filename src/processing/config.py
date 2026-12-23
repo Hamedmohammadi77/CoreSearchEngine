@@ -33,6 +33,7 @@ class ProcessingConfig:
     stopwords_path: Path = DEFAULT_STOPWORDS_PATH
     remove_stopwords: bool = True
     min_token_length: int = 1
+    drop_pure_numbers: bool = True
     min_processed_tokens: int = 20
 
     # Storage & reporting paths
@@ -52,6 +53,7 @@ class ProcessingConfig:
             "stopwords_path": str(self.stopwords_path),
             "remove_stopwords": self.remove_stopwords,
             "min_token_length": self.min_token_length,
+            "drop_pure_numbers": self.drop_pure_numbers,
             "min_processed_tokens": self.min_processed_tokens,
             "db_path": str(self.db_path),
             "report_path": str(self.report_path),

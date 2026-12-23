@@ -1,0 +1,201 @@
+{
+  "started_at": "2026-12-23T08:55:13.127893+00:00",
+  "finished_at": "2026-12-23T08:55:22.067877+00:00",
+  "elapsed_seconds": 8.94,
+  "source_documents_read": 2000,
+  "skipped_documents_count": 0,
+  "skipped_documents": [],
+  "stats": {
+    "total_docs": 2000,
+    "total_terms": 53100,
+    "total_postings": 550802,
+    "total_tokens": 1192677,
+    "avgdl": 596.3385,
+    "min_doc_length": 35,
+    "max_doc_length": 27931,
+    "idf_formula": "smooth_ln",
+    "schema_version": "1.0",
+    "built_at": "2026-12-23T08:55:13.189659+00:00",
+    "source_dataset_sha256": "37d1ed03fc42e11c4cc5c436e7ecae261423a85f4fee83ec0e94babb277ba19d",
+    "db_size_bytes": 29822976,
+    "top_20_df_terms": [
+      {
+        "term": "project",
+        "df": 1508,
+        "idf": 1.2822
+      },
+      {
+        "term": "game",
+        "df": 1364,
+        "idf": 1.382493
+      },
+      {
+        "term": "code",
+        "df": 1252,
+        "idf": 1.468106
+      },
+      {
+        "term": "engine",
+        "df": 1210,
+        "idf": 1.502201
+      },
+      {
+        "term": "development",
+        "df": 1146,
+        "idf": 1.556497
+      },
+      {
+        "term": "open",
+        "df": 1123,
+        "idf": 1.576753
+      },
+      {
+        "term": "support",
+        "df": 1108,
+        "idf": 1.590188
+      },
+      {
+        "term": "source",
+        "df": 1051,
+        "idf": 1.642954
+      },
+      {
+        "term": "features",
+        "df": 1048,
+        "idf": 1.64581
+      },
+      {
+        "term": "build",
+        "df": 1019,
+        "idf": 1.673844
+      },
+      {
+        "term": "version",
+        "df": 1012,
+        "idf": 1.680731
+      },
+      {
+        "term": "file",
+        "df": 983,
+        "idf": 1.709776
+      },
+      {
+        "term": "license",
+        "df": 983,
+        "idf": 1.709776
+      },
+      {
+        "term": "new",
+        "df": 965,
+        "idf": 1.728239
+      },
+      {
+        "term": "add",
+        "df": 960,
+        "idf": 1.733428
+      },
+      {
+        "term": "run",
+        "df": 960,
+        "idf": 1.733428
+      },
+      {
+        "term": "work",
+        "df": 923,
+        "idf": 1.77269
+      },
+      {
+        "term": "create",
+        "df": 914,
+        "idf": 1.782478
+      },
+      {
+        "term": "time",
+        "df": 888,
+        "idf": 1.811305
+      },
+      {
+        "term": "install",
+        "df": 870,
+        "idf": 1.83176
+      }
+    ],
+    "sample_rare_terms": [
+      {
+        "term": "00007ff77aa20000",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "00007ff77c24d530",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "00007ff77c274780",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "00007ff77fe45940",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "001f",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "005eff",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "005ms",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "0080ff",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "00bfddbe8cb7212653f3402de08857167238136c146ebe558449d8822eb8af9a",
+        "df": 1,
+        "idf": 7.908255
+      },
+      {
+        "term": "00ff00",
+        "df": 1,
+        "idf": 7.908255
+      }
+    ]
+  },
+  "integrity_check": {
+    "ok": true,
+    "errors": [],
+    "checked": {
+      "total_docs": 2000,
+      "total_terms": 53100,
+      "total_tokens": 1192677,
+      "total_postings": 550802,
+      "avgdl": 596.3385,
+      "df_mismatches": 0,
+      "idf_mismatches": 0,
+      "doc_length_mismatches": 0,
+      "orphan_terms": 0,
+      "orphan_postings": 0
+    }
+  },
+  "config": {
+    "source_db_path": "data\\raw\\core_search.db",
+    "index_db_path": "data\\index\\inverted_index.db",
+    "report_path": "data\\index\\index_report.json",
+    "idf_formula": "smooth_ln",
+    "schema_version": "1.0",
+    "min_doc_tokens": 1,
+    "batch_size": 1000
+  }
+}
