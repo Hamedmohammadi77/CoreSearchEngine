@@ -1,0 +1,2805 @@
+{
+  "generated_at": "2026-12-23T09:19:27.316822+00:00",
+  "top_k": 5,
+  "index_meta": {
+    "total_docs": 2000,
+    "total_terms": 53100,
+    "avgdl": 596.3385,
+    "tfidf_idf_formula": "smooth_ln"
+  },
+  "retrieval_config": {
+    "default_model": "bm25",
+    "default_top_k": 10,
+    "max_top_k": 100,
+    "tfidf_sublinear_tf": true,
+    "tfidf_use_length_norm": true,
+    "tfidf_use_qtf": true,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "bm25_use_qtf": true,
+    "snippet_max_chars": 240,
+    "index_db_path": "data\\index\\inverted_index.db",
+    "metadata_db_path": "data\\raw\\core_search.db"
+  },
+  "queries": [
+    {
+      "query": "How to implement Object Pooling in Unity?",
+      "tfidf": {
+        "query": "How to implement Object Pooling in Unity?",
+        "normalized_terms": [
+          "implement",
+          "object",
+          "pooling",
+          "unity"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 962,
+        "execution_time_ms": 1.38,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 930,
+            "repo_id": 633207270,
+            "rank": 1,
+            "score": 0.305251,
+            "full_name": "JanSeliv/PoolManager",
+            "name": "PoolManager",
+            "url": "https://github.com/JanSeliv/PoolManager",
+            "description": "Open-source plugin that helps reuse objects in UE5.7",
+            "language": "C++",
+            "stars": 191,
+            "topics": [
+              "c-plus-plus",
+              "cpp",
+              "game-development",
+              "object-pool",
+              "object-pool-pattern",
+              "object-pooling",
+              "objectpool",
+              "objectpool-pattern",
+              "plugin",
+              "plugin-repo",
+              "ue5",
+              "ue5-plugin",
+              "unreal",
+              "unreal-engine",
+              "unreal-engine-5",
+              "unreal-engine-code-plugin",
+              "unreal-engine-cpp-plugin",
+              "unreal-engine-plugin",
+              "unreal-plugin"
+            ],
+            "updated_at": "2026-12-05T17:00:15Z",
+            "snippet": "Open-source plugin that helps reuse objects in UE5.7",
+            "matched_terms": [
+              "object",
+              "pooling"
+            ]
+          },
+          {
+            "doc_id": 415,
+            "repo_id": 102166559,
+            "rank": 2,
+            "score": 0.301565,
+            "full_name": "keijiro/ProceduralMotionTrack",
+            "name": "ProceduralMotionTrack",
+            "url": "https://github.com/keijiro/ProceduralMotionTrack",
+            "description": "Simple procedural motion with Unity Timeline.",
+            "language": "C#",
+            "stars": 451,
+            "topics": [
+              "timeline",
+              "unity",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-04T21:21:28Z",
+            "snippet": "Simple procedural motion with Unity Timeline.",
+            "matched_terms": [
+              "object",
+              "unity"
+            ]
+          },
+          {
+            "doc_id": 267,
+            "repo_id": 103733805,
+            "rank": 3,
+            "score": 0.287715,
+            "full_name": "UnityCommunity/UnitySingleton",
+            "name": "UnitySingleton",
+            "url": "https://github.com/UnityCommunity/UnitySingleton",
+            "description": "The best way to implement singleton pattern in Unity.",
+            "language": "C#",
+            "stars": 710,
+            "topics": [
+              "csharp",
+              "csharp-code",
+              "csharp-library",
+              "csharp-script",
+              "design-pattern",
+              "design-patterns",
+              "singleton",
+              "singleton-pattern",
+              "singleton-standard",
+              "singletonpattern",
+              "unity",
+              "unity-scripts",
+              "unity-tutorial",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-04T21:21:32Z",
+            "snippet": "The best way to implement singleton pattern in Unity.",
+            "matched_terms": [
+              "implement",
+              "object",
+              "unity"
+            ]
+          },
+          {
+            "doc_id": 1586,
+            "repo_id": 60031614,
+            "rank": 4,
+            "score": 0.281306,
+            "full_name": "EcsRx/ecsrx.unity",
+            "name": "ecsrx.unity",
+            "url": "https://github.com/EcsRx/ecsrx.unity",
+            "description": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems.",
+            "language": "C#",
+            "stars": 421,
+            "topics": [
+              "ecs",
+              "ecsrx",
+              "game-development",
+              "unirx",
+              "unity3d",
+              "zenject"
+            ],
+            "updated_at": "2026-05-25T01:27:24Z",
+            "snippet": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems.",
+            "matched_terms": [
+              "implement",
+              "pooling",
+              "unity"
+            ]
+          },
+          {
+            "doc_id": 1015,
+            "repo_id": 514702502,
+            "rank": 5,
+            "score": 0.269296,
+            "full_name": "bennystarfighter/UnrealEngine-ObjectPool",
+            "name": "UnrealEngine-ObjectPool",
+            "url": "https://github.com/bennystarfighter/UnrealEngine-ObjectPool",
+            "description": "Unreal engine plugin providing an object pool packaged in a world subsystem for easy use.",
+            "language": "C++",
+            "stars": 105,
+            "topics": [
+              "c-plus-plus",
+              "object-pool",
+              "object-pooling",
+              "objectpool",
+              "objectpooling",
+              "plugin",
+              "unreal-engine",
+              "unreal-engine-5",
+              "unreal-engine-plugin",
+              "unrealengine"
+            ],
+            "updated_at": "2026-12-09T09:24:16Z",
+            "snippet": "Unreal engine plugin providing an object pool packaged in a world subsystem for easy use.",
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "How to implement Object Pooling in Unity?",
+        "normalized_terms": [
+          "implement",
+          "object",
+          "pooling",
+          "unity"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 962,
+        "execution_time_ms": 0.925,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 383,
+            "repo_id": 134061878,
+            "rank": 1,
+            "score": 14.515594,
+            "full_name": "Mukarillo/UnityDynamicScrollRect",
+            "name": "UnityDynamicScrollRect",
+            "url": "https://github.com/Mukarillo/UnityDynamicScrollRect",
+            "description": "An optimized approach to lists with dozens of elements and a Pooling system",
+            "language": "C#",
+            "stars": 492,
+            "topics": [
+              "scroll",
+              "scrollview",
+              "ui",
+              "ui-components",
+              "unity",
+              "unity2d",
+              "unity3d-plugin"
+            ],
+            "updated_at": "2026-12-04T21:22:50Z",
+            "snippet": "An optimized approach to lists with dozens of elements and a Pooling system",
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling",
+              "unity"
+            ]
+          },
+          {
+            "doc_id": 1015,
+            "repo_id": 514702502,
+            "rank": 2,
+            "score": 13.525866,
+            "full_name": "bennystarfighter/UnrealEngine-ObjectPool",
+            "name": "UnrealEngine-ObjectPool",
+            "url": "https://github.com/bennystarfighter/UnrealEngine-ObjectPool",
+            "description": "Unreal engine plugin providing an object pool packaged in a world subsystem for easy use.",
+            "language": "C++",
+            "stars": 105,
+            "topics": [
+              "c-plus-plus",
+              "object-pool",
+              "object-pooling",
+              "objectpool",
+              "objectpooling",
+              "plugin",
+              "unreal-engine",
+              "unreal-engine-5",
+              "unreal-engine-plugin",
+              "unrealengine"
+            ],
+            "updated_at": "2026-12-09T09:24:16Z",
+            "snippet": "Unreal engine plugin providing an object pool packaged in a world subsystem for easy use.",
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling"
+            ]
+          },
+          {
+            "doc_id": 340,
+            "repo_id": 468841487,
+            "rank": 3,
+            "score": 13.360954,
+            "full_name": "LibraStack/Match3-SDK",
+            "name": "Match3-SDK",
+            "url": "https://github.com/LibraStack/Match3-SDK",
+            "description": "SDK for creating Match 3 games",
+            "language": "C#",
+            "stars": 562,
+            "topics": [
+              "game",
+              "match3",
+              "unity",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-17T00:24:45Z",
+            "snippet": "SDK for creating Match 3 games",
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling",
+              "unity"
+            ]
+          },
+          {
+            "doc_id": 1586,
+            "repo_id": 60031614,
+            "rank": 4,
+            "score": 13.010151,
+            "full_name": "EcsRx/ecsrx.unity",
+            "name": "ecsrx.unity",
+            "url": "https://github.com/EcsRx/ecsrx.unity",
+            "description": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems.",
+            "language": "C#",
+            "stars": 421,
+            "topics": [
+              "ecs",
+              "ecsrx",
+              "game-development",
+              "unirx",
+              "unity3d",
+              "zenject"
+            ],
+            "updated_at": "2026-05-25T01:27:24Z",
+            "snippet": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems.",
+            "matched_terms": [
+              "implement",
+              "pooling",
+              "unity"
+            ]
+          },
+          {
+            "doc_id": 351,
+            "repo_id": 102653337,
+            "rank": 5,
+            "score": 12.947519,
+            "full_name": "EcsRx/ecsrx",
+            "name": "ecsrx",
+            "url": "https://github.com/EcsRx/ecsrx",
+            "description": "A reactive take on the ECS pattern for .net game developers",
+            "language": "C#",
+            "stars": 541,
+            "topics": [
+              "csharp",
+              "design-patterns",
+              "discord-chat",
+              "ecs",
+              "ecs-pattern",
+              "ecsrx",
+              "game-development",
+              "gitbook",
+              "godot",
+              "ioc",
+              "ioc-container",
+              "monogame",
+              "nuget",
+              "reactive-extensions",
+              "rx",
+              "unity",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-04T21:21:30Z",
+            "snippet": "A reactive take on the ECS pattern for .net game developers",
+            "matched_terms": [
+              "implement",
+              "pooling",
+              "unity"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "A* pathfinding in Godot",
+      "tfidf": {
+        "query": "A* pathfinding in Godot",
+        "normalized_terms": [
+          "a*",
+          "pathfinding",
+          "godot"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 483,
+        "execution_time_ms": 0.379,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1606,
+            "repo_id": 99032606,
+            "rank": 1,
+            "score": 0.286703,
+            "full_name": "roy-t/AStar",
+            "name": "AStar",
+            "url": "https://github.com/roy-t/AStar",
+            "description": "A fast 2D path finding library based on the A* algorithm. Works with both grids and graphs. Supports any .NET variant that supports .NETStandard 2.0 or higher. This library has no external dependencies. The library is licensed under the MIT license.",
+            "language": "C#",
+            "stars": 370,
+            "topics": [
+              "astar",
+              "csharp",
+              "csharp-library",
+              "dotnet",
+              "dotnetstandard",
+              "game-dev",
+              "game-development",
+              "pathfinding"
+            ],
+            "updated_at": "2026-11-28T04:15:02Z",
+            "snippet": "A fast 2D path finding library based on the A* algorithm. Works with both grids and graphs. Supports any .NET variant that supports .NETStandard 2.0 or higher. This library has no external dependencies. The library is licensed under the…",
+            "matched_terms": [
+              "a*",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 485,
+            "repo_id": 226368168,
+            "rank": 2,
+            "score": 0.279471,
+            "full_name": "GDQuest/godot-steering-ai-framework",
+            "name": "godot-steering-ai-framework",
+            "url": "https://github.com/GDQuest/godot-steering-ai-framework",
+            "description": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D.",
+            "language": "GDScript",
+            "stars": 1605,
+            "topics": [
+              "agents",
+              "ai",
+              "algorithms",
+              "artificial-intelligence",
+              "framework",
+              "game-development",
+              "gdscript",
+              "godot",
+              "godot-engine",
+              "godot-game-engine",
+              "steering-behaviors"
+            ],
+            "updated_at": "2026-12-23T02:32:08Z",
+            "snippet": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D.",
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 524,
+            "repo_id": 195289778,
+            "rank": 3,
+            "score": 0.265628,
+            "full_name": "ramaureirac/godot-tactical-rpg",
+            "name": "godot-tactical-rpg",
+            "url": "https://github.com/ramaureirac/godot-tactical-rpg",
+            "description": "A tactical role-playing game demo for the Godot Engine",
+            "language": "GDScript",
+            "stars": 993,
+            "topics": [
+              "game",
+              "game-development",
+              "gamedev",
+              "gdscript",
+              "godot",
+              "godot-demo",
+              "godot-engine",
+              "godot3",
+              "godot4",
+              "godotengine",
+              "pathfinding",
+              "tactical-rpg",
+              "tactics",
+              "turn-based-strategy"
+            ],
+            "updated_at": "2026-12-17T11:11:42Z",
+            "snippet": "A tactical role-playing game demo for the Godot Engine",
+            "matched_terms": [
+              "godot",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 578,
+            "repo_id": 290020014,
+            "rank": 4,
+            "score": 0.264062,
+            "full_name": "gdquest-demos/godot-2d-builder",
+            "name": "godot-2d-builder",
+            "url": "https://github.com/gdquest-demos/godot-2d-builder",
+            "description": "A simulation game demo made in Godot and inspired by Factorio.",
+            "language": "GDScript",
+            "stars": 579,
+            "topics": [
+              "godot",
+              "simulation"
+            ],
+            "updated_at": "2026-12-18T12:57:17Z",
+            "snippet": "A simulation game demo made in Godot and inspired by Factorio.",
+            "matched_terms": [
+              "godot"
+            ]
+          },
+          {
+            "doc_id": 521,
+            "repo_id": 184327208,
+            "rank": 5,
+            "score": 0.25585,
+            "full_name": "godot-extended-libraries/godot-realistic-water",
+            "name": "godot-realistic-water",
+            "url": "https://github.com/godot-extended-libraries/godot-realistic-water",
+            "description": "Godot - Realistic Water Shader",
+            "language": "GDShader",
+            "stars": 1000,
+            "topics": [
+              "godot",
+              "godot-demo",
+              "godot-engine",
+              "godot-shader",
+              "godotengine",
+              "shader"
+            ],
+            "updated_at": "2026-12-20T05:55:29Z",
+            "snippet": "Godot - Realistic Water Shader",
+            "matched_terms": [
+              "godot"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "A* pathfinding in Godot",
+        "normalized_terms": [
+          "a*",
+          "pathfinding",
+          "godot"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 483,
+        "execution_time_ms": 0.376,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1606,
+            "repo_id": 99032606,
+            "rank": 1,
+            "score": 16.269312,
+            "full_name": "roy-t/AStar",
+            "name": "AStar",
+            "url": "https://github.com/roy-t/AStar",
+            "description": "A fast 2D path finding library based on the A* algorithm. Works with both grids and graphs. Supports any .NET variant that supports .NETStandard 2.0 or higher. This library has no external dependencies. The library is licensed under the MIT license.",
+            "language": "C#",
+            "stars": 370,
+            "topics": [
+              "astar",
+              "csharp",
+              "csharp-library",
+              "dotnet",
+              "dotnetstandard",
+              "game-dev",
+              "game-development",
+              "pathfinding"
+            ],
+            "updated_at": "2026-11-28T04:15:02Z",
+            "snippet": "A fast 2D path finding library based on the A* algorithm. Works with both grids and graphs. Supports any .NET variant that supports .NETStandard 2.0 or higher. This library has no external dependencies. The library is licensed under the…",
+            "matched_terms": [
+              "a*",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 178,
+            "repo_id": 613697580,
+            "rank": 2,
+            "score": 15.688774,
+            "full_name": "ikpil/DotRecast",
+            "name": "DotRecast",
+            "url": "https://github.com/ikpil/DotRecast",
+            "description": "DotRecast - a C# port of Recast & Detour, Industry-standard navigation mesh toolset for .NET, Unity3D, games, servers",
+            "language": "C#",
+            "stars": 979,
+            "topics": [
+              "ai",
+              "crowd-simulation",
+              "csharp",
+              "detour",
+              "game",
+              "game-development",
+              "gamedev",
+              "navigation",
+              "navmesh",
+              "pathfinder",
+              "pathfinding",
+              "recast",
+              "recastnavigation",
+              "server",
+              "unity",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-22T23:43:32Z",
+            "snippet": "DotRecast - a C# port of Recast & Detour, Industry-standard navigation mesh toolset for .NET, Unity3D, games, servers",
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 399,
+            "repo_id": 186104718,
+            "rank": 3,
+            "score": 15.584449,
+            "full_name": "Habrador/Self-driving-vehicle",
+            "name": "Self-driving-vehicle",
+            "url": "https://github.com/Habrador/Self-driving-vehicle",
+            "description": "Simulation of path planning for self-driving vehicles in Unity. This is also an implementation of the Hybrid A* pathfinding algorithm which is useful if you are interested in pathfinding for vehicles.",
+            "language": "C#",
+            "stars": 466,
+            "topics": [
+              "a-star",
+              "autonomous-car",
+              "autonomous-navigation",
+              "autonomous-vehicles",
+              "dubins-path",
+              "flowfield",
+              "hybrid-a-star",
+              "motion-planning",
+              "open-source",
+              "path-planning",
+              "pathfinding",
+              "reeds-shepp-curves",
+              "robotics",
+              "self-driving-car",
+              "selfdriving",
+              "summon",
+              "tesla",
+              "unit3d",
+              "unity",
+              "unity-library"
+            ],
+            "updated_at": "2026-12-21T17:24:56Z",
+            "snippet": "Simulation of path planning for self-driving vehicles in Unity. This is also an implementation of the Hybrid A* pathfinding algorithm which is useful if you are interested in pathfinding for vehicles.",
+            "matched_terms": [
+              "a*",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 747,
+            "repo_id": 135931023,
+            "rank": 4,
+            "score": 14.692672,
+            "full_name": "romlok/godot-gdhexgrid",
+            "name": "godot-gdhexgrid",
+            "url": "https://github.com/romlok/godot-gdhexgrid",
+            "description": "A GDScript hexagonal grid implementation for Godot.",
+            "language": "GDScript",
+            "stars": 215,
+            "topics": [
+              "godot",
+              "hex-grid"
+            ],
+            "updated_at": "2026-10-15T14:58:55Z",
+            "snippet": "A GDScript hexagonal grid implementation for Godot.",
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ]
+          },
+          {
+            "doc_id": 485,
+            "repo_id": 226368168,
+            "rank": 5,
+            "score": 14.20037,
+            "full_name": "GDQuest/godot-steering-ai-framework",
+            "name": "godot-steering-ai-framework",
+            "url": "https://github.com/GDQuest/godot-steering-ai-framework",
+            "description": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D.",
+            "language": "GDScript",
+            "stars": 1605,
+            "topics": [
+              "agents",
+              "ai",
+              "algorithms",
+              "artificial-intelligence",
+              "framework",
+              "game-development",
+              "gdscript",
+              "godot",
+              "godot-engine",
+              "godot-game-engine",
+              "steering-behaviors"
+            ],
+            "updated_at": "2026-12-23T02:32:08Z",
+            "snippet": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D.",
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "ECS architecture",
+      "tfidf": {
+        "query": "ECS architecture",
+        "normalized_terms": [
+          "ecs",
+          "architecture"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 335,
+        "execution_time_ms": 0.262,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 329,
+            "repo_id": 133339813,
+            "rank": 1,
+            "score": 0.32257,
+            "full_name": "keijiro/Firefly",
+            "name": "Firefly",
+            "url": "https://github.com/keijiro/Firefly",
+            "description": "Unity ECS example for special effects",
+            "language": "C#",
+            "stars": 574,
+            "topics": [
+              "burst",
+              "c-sharp",
+              "ecs",
+              "graphics",
+              "unity",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-07T10:25:16Z",
+            "snippet": "Unity ECS example for special effects",
+            "matched_terms": [
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 1201,
+            "repo_id": 252572653,
+            "rank": 2,
+            "score": 0.303235,
+            "full_name": "NateTheGreatt/bitECS",
+            "name": "bitECS",
+            "url": "https://github.com/NateTheGreatt/bitECS",
+            "description": "Flexible, minimal, data-oriented ECS library for Typescript",
+            "language": "TypeScript",
+            "stars": 1560,
+            "topics": [
+              "ecs",
+              "entitycomponentsystem",
+              "functional",
+              "game",
+              "game-development",
+              "game-engine",
+              "gamedev",
+              "high-performance",
+              "particles"
+            ],
+            "updated_at": "2026-12-19T17:26:11Z",
+            "snippet": "Flexible, minimal, data-oriented ECS library for Typescript",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 1151,
+            "repo_id": 556157877,
+            "rank": 3,
+            "score": 0.264358,
+            "full_name": "isadorasophia/murder",
+            "name": "murder",
+            "url": "https://github.com/isadorasophia/murder",
+            "description": "Murder is a pixel art ECS game engine.",
+            "language": "C#",
+            "stars": 3373,
+            "topics": [
+              "fna",
+              "game-engine",
+              "gamedev",
+              "multi-platform"
+            ],
+            "updated_at": "2026-12-20T22:28:00Z",
+            "snippet": "Murder is a pixel art ECS game engine.",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 790,
+            "repo_id": 909916452,
+            "rank": 4,
+            "score": 0.246745,
+            "full_name": "itsBuggingMe/Frent",
+            "name": "Frent",
+            "url": "https://github.com/itsBuggingMe/Frent",
+            "description": "A high performance component oriented take on ECS that supports sparse sets and archetypes seamlessly.",
+            "language": "C#",
+            "stars": 187,
+            "topics": [
+              "csharp",
+              "data-oriented-design",
+              "dotnet10",
+              "dotnet8",
+              "dotnet9",
+              "ecs",
+              "entity-component-framework",
+              "entity-component-system",
+              "game-architecture",
+              "gamedev",
+              "godot",
+              "high-performance",
+              "monogame",
+              "netstandard21",
+              "unity",
+              "xna"
+            ],
+            "updated_at": "2026-11-14T08:17:48Z",
+            "snippet": "A high performance component oriented take on ECS that supports sparse sets and archetypes seamlessly.",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 1639,
+            "repo_id": 182022786,
+            "rank": 5,
+            "score": 0.233626,
+            "full_name": "fritzy/ape-ecs",
+            "name": "ape-ecs",
+            "url": "https://github.com/fritzy/ape-ecs",
+            "description": "Entity-Component-System library for JavaScript.",
+            "language": "TypeScript",
+            "stars": 312,
+            "topics": [
+              "ecs",
+              "entity-component-system",
+              "game-development",
+              "game-library",
+              "hacktoberfest",
+              "hacktoberfest2020",
+              "simulation-modeling"
+            ],
+            "updated_at": "2026-12-16T09:47:27Z",
+            "snippet": "Entity-Component-System library for JavaScript.",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "ECS architecture",
+        "normalized_terms": [
+          "ecs",
+          "architecture"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 335,
+        "execution_time_ms": 0.272,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1350,
+            "repo_id": 450453231,
+            "rank": 1,
+            "score": 10.168832,
+            "full_name": "yohamta0/donburi-ecs",
+            "name": "donburi-ecs",
+            "url": "https://github.com/yohamta0/donburi-ecs",
+            "description": "Just another ECS library for Go/Ebitengine",
+            "language": "Go",
+            "stars": 407,
+            "topics": [
+              "ebitengine",
+              "ecs",
+              "entity-component-system",
+              "game-engine",
+              "gamedev"
+            ],
+            "updated_at": "2026-11-28T19:26:41Z",
+            "snippet": "Just another ECS library for Go/Ebitengine",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 1151,
+            "repo_id": 556157877,
+            "rank": 2,
+            "score": 9.681721,
+            "full_name": "isadorasophia/murder",
+            "name": "murder",
+            "url": "https://github.com/isadorasophia/murder",
+            "description": "Murder is a pixel art ECS game engine.",
+            "language": "C#",
+            "stars": 3373,
+            "topics": [
+              "fna",
+              "game-engine",
+              "gamedev",
+              "multi-platform"
+            ],
+            "updated_at": "2026-12-20T22:28:00Z",
+            "snippet": "Murder is a pixel art ECS game engine.",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 1201,
+            "repo_id": 252572653,
+            "rank": 3,
+            "score": 9.565244,
+            "full_name": "NateTheGreatt/bitECS",
+            "name": "bitECS",
+            "url": "https://github.com/NateTheGreatt/bitECS",
+            "description": "Flexible, minimal, data-oriented ECS library for Typescript",
+            "language": "TypeScript",
+            "stars": 1560,
+            "topics": [
+              "ecs",
+              "entitycomponentsystem",
+              "functional",
+              "game",
+              "game-development",
+              "game-engine",
+              "gamedev",
+              "high-performance",
+              "particles"
+            ],
+            "updated_at": "2026-12-19T17:26:11Z",
+            "snippet": "Flexible, minimal, data-oriented ECS library for Typescript",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 351,
+            "repo_id": 102653337,
+            "rank": 4,
+            "score": 9.564511,
+            "full_name": "EcsRx/ecsrx",
+            "name": "ecsrx",
+            "url": "https://github.com/EcsRx/ecsrx",
+            "description": "A reactive take on the ECS pattern for .net game developers",
+            "language": "C#",
+            "stars": 541,
+            "topics": [
+              "csharp",
+              "design-patterns",
+              "discord-chat",
+              "ecs",
+              "ecs-pattern",
+              "ecsrx",
+              "game-development",
+              "gitbook",
+              "godot",
+              "ioc",
+              "ioc-container",
+              "monogame",
+              "nuget",
+              "reactive-extensions",
+              "rx",
+              "unity",
+              "unity3d"
+            ],
+            "updated_at": "2026-12-04T21:21:30Z",
+            "snippet": "A reactive take on the ECS pattern for .net game developers",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          },
+          {
+            "doc_id": 1586,
+            "repo_id": 60031614,
+            "rank": 5,
+            "score": 9.546982,
+            "full_name": "EcsRx/ecsrx.unity",
+            "name": "ecsrx.unity",
+            "url": "https://github.com/EcsRx/ecsrx.unity",
+            "description": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems.",
+            "language": "C#",
+            "stars": 421,
+            "topics": [
+              "ecs",
+              "ecsrx",
+              "game-development",
+              "unirx",
+              "unity3d",
+              "zenject"
+            ],
+            "updated_at": "2026-05-25T01:27:24Z",
+            "snippet": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems.",
+            "matched_terms": [
+              "architecture",
+              "ecs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "C++ memory management game engine",
+      "tfidf": {
+        "query": "C++ memory management game engine",
+        "normalized_terms": [
+          "c++",
+          "memory",
+          "management",
+          "game",
+          "engine"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 1677,
+        "execution_time_ms": 1.627,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 841,
+            "repo_id": 105180231,
+            "rank": 1,
+            "score": 0.445955,
+            "full_name": "tomlooman/SimpleFPSTemplate",
+            "name": "SimpleFPSTemplate",
+            "url": "https://github.com/tomlooman/SimpleFPSTemplate",
+            "description": "Simple C++ FPS Template for Unreal Engine",
+            "language": "C++",
+            "stars": 694,
+            "topics": [
+              "cpp",
+              "fps",
+              "fps-game",
+              "game",
+              "shooter",
+              "template",
+              "ue4",
+              "ue5",
+              "unreal-engine"
+            ],
+            "updated_at": "2026-12-22T05:14:20Z",
+            "snippet": "Simple C++ FPS Template for Unreal Engine",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 1436,
+            "repo_id": 32591102,
+            "rank": 2,
+            "score": 0.377245,
+            "full_name": "tomlooman/EpicSurvivalGame",
+            "name": "EpicSurvivalGame",
+            "url": "https://github.com/tomlooman/EpicSurvivalGame",
+            "description": "Third-person Survival Game for Unreal Engine (Sample Project)",
+            "language": "C++",
+            "stars": 3404,
+            "topics": [
+              "c-plus-plus",
+              "cpp",
+              "fps",
+              "game",
+              "game-development",
+              "multiplayer",
+              "survival",
+              "survivalgame",
+              "tps",
+              "tutorial",
+              "ue4",
+              "unreal-engine-4"
+            ],
+            "updated_at": "2026-12-22T11:04:35Z",
+            "snippet": "Third-person Survival Game for Unreal Engine (Sample Project)",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 1730,
+            "repo_id": 19118434,
+            "rank": 3,
+            "score": 0.357399,
+            "full_name": "morganbengtsson/mos",
+            "name": "mos",
+            "url": "https://github.com/morganbengtsson/mos",
+            "description": "Lightweight game engine.",
+            "language": "C++",
+            "stars": 217,
+            "topics": [
+              "3d-audio",
+              "3d-graphics",
+              "c-plus-plus",
+              "c-plus-plus-11",
+              "c-plus-plus-14",
+              "c-plus-plus-17",
+              "game-development",
+              "game-engine",
+              "glm",
+              "graphics-engine",
+              "lightweight-game-engine",
+              "openal",
+              "opengl",
+              "stb-image"
+            ],
+            "updated_at": "2026-04-19T00:44:45Z",
+            "snippet": "Lightweight game engine.",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management"
+            ]
+          },
+          {
+            "doc_id": 1026,
+            "repo_id": 890417804,
+            "rank": 4,
+            "score": 0.313841,
+            "full_name": "strayTrain/SimpleGameplayAbilitySystem",
+            "name": "SimpleGameplayAbilitySystem",
+            "url": "https://github.com/strayTrain/SimpleGameplayAbilitySystem",
+            "description": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System",
+            "language": "C++",
+            "stars": 101,
+            "topics": [
+              "ue5",
+              "unreal-engine",
+              "unreal-engine-5",
+              "unreal-engine-plugin"
+            ],
+            "updated_at": "2026-11-12T02:37:59Z",
+            "snippet": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 806,
+            "repo_id": 272471242,
+            "rank": 5,
+            "score": 0.300177,
+            "full_name": "nxrighthere/UnrealCLR",
+            "name": "UnrealCLR",
+            "url": "https://github.com/nxrighthere/UnrealCLR",
+            "description": "Unreal Engine .NET 6 integration",
+            "language": "C#",
+            "stars": 3303,
+            "topics": [
+              "aec",
+              "dotnet",
+              "game-development",
+              "game-framework",
+              "gamedev",
+              "plugin",
+              "unreal-engine",
+              "unreal-engine-4",
+              "unreal-engine-5"
+            ],
+            "updated_at": "2026-12-18T02:16:11Z",
+            "snippet": "Unreal Engine .NET 6 integration",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "C++ memory management game engine",
+        "normalized_terms": [
+          "c++",
+          "memory",
+          "management",
+          "game",
+          "engine"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 1677,
+        "execution_time_ms": 1.792,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 806,
+            "repo_id": 272471242,
+            "rank": 1,
+            "score": 11.86399,
+            "full_name": "nxrighthere/UnrealCLR",
+            "name": "UnrealCLR",
+            "url": "https://github.com/nxrighthere/UnrealCLR",
+            "description": "Unreal Engine .NET 6 integration",
+            "language": "C#",
+            "stars": 3303,
+            "topics": [
+              "aec",
+              "dotnet",
+              "game-development",
+              "game-framework",
+              "gamedev",
+              "plugin",
+              "unreal-engine",
+              "unreal-engine-4",
+              "unreal-engine-5"
+            ],
+            "updated_at": "2026-12-18T02:16:11Z",
+            "snippet": "Unreal Engine .NET 6 integration",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ]
+          },
+          {
+            "doc_id": 1192,
+            "repo_id": 147021312,
+            "rank": 2,
+            "score": 10.953946,
+            "full_name": "raizam/gamedev_libraries",
+            "name": "gamedev_libraries",
+            "url": "https://github.com/raizam/gamedev_libraries",
+            "description": "A collection of open source c/c++ libraries for gamedev",
+            "language": null,
+            "stars": 1805,
+            "topics": [
+              "c",
+              "cplusplus",
+              "game-engine",
+              "gamedev",
+              "gamedev-library"
+            ],
+            "updated_at": "2026-12-21T21:23:44Z",
+            "snippet": "A collection of open source c/c++ libraries for gamedev",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ]
+          },
+          {
+            "doc_id": 1950,
+            "repo_id": 1003776881,
+            "rank": 3,
+            "score": 10.211966,
+            "full_name": "manuel5975p/WGVK",
+            "name": "WGVK",
+            "url": "https://github.com/manuel5975p/WGVK",
+            "description": "A self-contained high-performance WebGPU implementation on Vulkan",
+            "language": "C",
+            "stars": 171,
+            "topics": [
+              "graphics-programming",
+              "shaders",
+              "vulkan-api",
+              "webgpu"
+            ],
+            "updated_at": "2026-12-17T02:57:38Z",
+            "snippet": "A self-contained high-performance WebGPU implementation on Vulkan",
+            "matched_terms": [
+              "c++",
+              "management",
+              "memory"
+            ]
+          },
+          {
+            "doc_id": 817,
+            "repo_id": 630492529,
+            "rank": 4,
+            "score": 10.159614,
+            "full_name": "MrRobinOfficial/Guide-UnrealEngine",
+            "name": "Guide-UnrealEngine",
+            "url": "https://github.com/MrRobinOfficial/Guide-UnrealEngine",
+            "description": "This repository is designed to help developers learn how to get started with Unreal Engine and C++.",
+            "language": "Markdown",
+            "stars": 1449,
+            "topics": [
+              "cpp",
+              "docs",
+              "documentation",
+              "examples",
+              "guide",
+              "learn",
+              "unreal-engine"
+            ],
+            "updated_at": "2026-12-23T04:21:19Z",
+            "snippet": "This repository is designed to help developers learn how to get started with Unreal Engine and C++.",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ]
+          },
+          {
+            "doc_id": 1425,
+            "repo_id": 143963119,
+            "rank": 5,
+            "score": 10.06586,
+            "full_name": "ultralight-ux/Ultralight",
+            "name": "Ultralight",
+            "url": "https://github.com/ultralight-ux/Ultralight",
+            "description": "Lightweight, high-performance HTML renderer for game and app developers.",
+            "language": "CMake",
+            "stars": 5047,
+            "topics": [
+              "cross-platform",
+              "desktop-apps",
+              "directx-11",
+              "game-development",
+              "gamedev",
+              "games",
+              "gpu",
+              "html-renderer",
+              "linux",
+              "macos",
+              "metal",
+              "opengl",
+              "ultralight",
+              "webkit",
+              "windows"
+            ],
+            "updated_at": "2026-12-22T10:03:51Z",
+            "snippet": "Lightweight, high-performance HTML renderer for game and app developers.",
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "custom HLSL GLSL water shader",
+      "tfidf": {
+        "query": "custom HLSL GLSL water shader",
+        "normalized_terms": [
+          "custom",
+          "hlsl",
+          "glsl",
+          "water",
+          "shader"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 993,
+        "execution_time_ms": 0.777,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1833,
+            "repo_id": 102559301,
+            "rank": 1,
+            "score": 0.609096,
+            "full_name": "mellinoe/ShaderGen",
+            "name": "ShaderGen",
+            "url": "https://github.com/mellinoe/ShaderGen",
+            "description": "Proof-of-concept library for generating HLSL, GLSL, and Metal shader code from C#,",
+            "language": "C#",
+            "stars": 515,
+            "topics": [
+              "direct3d",
+              "games",
+              "glsl",
+              "graphics",
+              "hlsl",
+              "opengl",
+              "shaders",
+              "vulkan"
+            ],
+            "updated_at": "2026-12-11T17:52:22Z",
+            "snippet": "Proof-of-concept library for generating HLSL, GLSL, and Metal shader code from C#,",
+            "matched_terms": [
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          },
+          {
+            "doc_id": 521,
+            "repo_id": 184327208,
+            "rank": 2,
+            "score": 0.494504,
+            "full_name": "godot-extended-libraries/godot-realistic-water",
+            "name": "godot-realistic-water",
+            "url": "https://github.com/godot-extended-libraries/godot-realistic-water",
+            "description": "Godot - Realistic Water Shader",
+            "language": "GDShader",
+            "stars": 1000,
+            "topics": [
+              "godot",
+              "godot-demo",
+              "godot-engine",
+              "godot-shader",
+              "godotengine",
+              "shader"
+            ],
+            "updated_at": "2026-12-20T05:55:29Z",
+            "snippet": "Godot - Realistic Water Shader",
+            "matched_terms": [
+              "shader",
+              "water"
+            ]
+          },
+          {
+            "doc_id": 1937,
+            "repo_id": 252505912,
+            "rank": 3,
+            "score": 0.474483,
+            "full_name": "daniel-ilett/water-urp",
+            "name": "water-urp",
+            "url": "https://github.com/daniel-ilett/water-urp",
+            "description": "A stylised water shader for Unity's Universal Render Pipeline.",
+            "language": "Mathematica",
+            "stars": 189,
+            "topics": [
+              "shadergraph",
+              "shaders",
+              "unity",
+              "urp",
+              "water"
+            ],
+            "updated_at": "2026-12-04T21:26:50Z",
+            "snippet": "A stylised water shader for Unity's Universal Render Pipeline.",
+            "matched_terms": [
+              "shader",
+              "water"
+            ]
+          },
+          {
+            "doc_id": 108,
+            "repo_id": 106167869,
+            "rank": 4,
+            "score": 0.448995,
+            "full_name": "smkplus/ShaderMan",
+            "name": "ShaderMan",
+            "url": "https://github.com/smkplus/ShaderMan",
+            "description": "Convert ShaderToy to Unity  HLSL/CG",
+            "language": "GLSL",
+            "stars": 1499,
+            "topics": [
+              "glsl",
+              "shaders",
+              "shadertoy",
+              "unity"
+            ],
+            "updated_at": "2026-12-11T17:52:33Z",
+            "snippet": "Convert ShaderToy to Unity HLSL/CG",
+            "matched_terms": [
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          },
+          {
+            "doc_id": 1827,
+            "repo_id": 1760351,
+            "rank": 5,
+            "score": 0.442954,
+            "full_name": "aras-p/hlsl2glslfork",
+            "name": "hlsl2glslfork",
+            "url": "https://github.com/aras-p/hlsl2glslfork",
+            "description": "HLSL to GLSL language translator based on ATI's HLSL2GLSL. Used in Unity.",
+            "language": "C++",
+            "stars": 574,
+            "topics": [
+              "cross-compiler",
+              "glsl",
+              "hlsl",
+              "shaders"
+            ],
+            "updated_at": "2026-12-21T14:15:31Z",
+            "snippet": "HLSL to GLSL language translator based on ATI's HLSL2GLSL. Used in Unity.",
+            "matched_terms": [
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "custom HLSL GLSL water shader",
+        "normalized_terms": [
+          "custom",
+          "hlsl",
+          "glsl",
+          "water",
+          "shader"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 993,
+        "execution_time_ms": 0.833,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1833,
+            "repo_id": 102559301,
+            "rank": 1,
+            "score": 16.269258,
+            "full_name": "mellinoe/ShaderGen",
+            "name": "ShaderGen",
+            "url": "https://github.com/mellinoe/ShaderGen",
+            "description": "Proof-of-concept library for generating HLSL, GLSL, and Metal shader code from C#,",
+            "language": "C#",
+            "stars": 515,
+            "topics": [
+              "direct3d",
+              "games",
+              "glsl",
+              "graphics",
+              "hlsl",
+              "opengl",
+              "shaders",
+              "vulkan"
+            ],
+            "updated_at": "2026-12-11T17:52:22Z",
+            "snippet": "Proof-of-concept library for generating HLSL, GLSL, and Metal shader code from C#,",
+            "matched_terms": [
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          },
+          {
+            "doc_id": 2000,
+            "repo_id": 274364316,
+            "rank": 2,
+            "score": 16.097146,
+            "full_name": "butterw/bShaders",
+            "name": "bShaders",
+            "url": "https://github.com/butterw/bShaders",
+            "description": "Video playback Effects/Filters (DirectX .hlsl pixel shaders, mpv .hook)",
+            "language": "HLSL",
+            "stars": 114,
+            "topics": [
+              "glsl-shaders",
+              "hlsl",
+              "mpc-hc",
+              "mpv",
+              "mpv-scripts",
+              "shaders"
+            ],
+            "updated_at": "2026-12-15T13:26:07Z",
+            "snippet": "Video playback Effects/Filters (DirectX .hlsl pixel shaders, mpv .hook)",
+            "matched_terms": [
+              "custom",
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          },
+          {
+            "doc_id": 1827,
+            "repo_id": 1760351,
+            "rank": 3,
+            "score": 15.743864,
+            "full_name": "aras-p/hlsl2glslfork",
+            "name": "hlsl2glslfork",
+            "url": "https://github.com/aras-p/hlsl2glslfork",
+            "description": "HLSL to GLSL language translator based on ATI's HLSL2GLSL. Used in Unity.",
+            "language": "C++",
+            "stars": 574,
+            "topics": [
+              "cross-compiler",
+              "glsl",
+              "hlsl",
+              "shaders"
+            ],
+            "updated_at": "2026-12-21T14:15:31Z",
+            "snippet": "HLSL to GLSL language translator based on ATI's HLSL2GLSL. Used in Unity.",
+            "matched_terms": [
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          },
+          {
+            "doc_id": 108,
+            "repo_id": 106167869,
+            "rank": 4,
+            "score": 15.28402,
+            "full_name": "smkplus/ShaderMan",
+            "name": "ShaderMan",
+            "url": "https://github.com/smkplus/ShaderMan",
+            "description": "Convert ShaderToy to Unity  HLSL/CG",
+            "language": "GLSL",
+            "stars": 1499,
+            "topics": [
+              "glsl",
+              "shaders",
+              "shadertoy",
+              "unity"
+            ],
+            "updated_at": "2026-12-11T17:52:33Z",
+            "snippet": "Convert ShaderToy to Unity HLSL/CG",
+            "matched_terms": [
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          },
+          {
+            "doc_id": 1904,
+            "repo_id": 89869072,
+            "rank": 5,
+            "score": 15.244081,
+            "full_name": "houmain/gpupad",
+            "name": "gpupad",
+            "url": "https://github.com/houmain/gpupad",
+            "description": "A flexible GLSL and HLSL shader editor and IDE.",
+            "language": "C++",
+            "stars": 229,
+            "topics": [
+              "compute",
+              "cross-platform",
+              "editor",
+              "glsl",
+              "glsl-shaders",
+              "gpgpu",
+              "gpupad",
+              "hlsl",
+              "hlsl-shaders",
+              "javascript",
+              "opengl",
+              "shaders",
+              "vulkan"
+            ],
+            "updated_at": "2026-12-11T17:51:47Z",
+            "snippet": "A flexible GLSL and HLSL shader editor and IDE.",
+            "matched_terms": [
+              "custom",
+              "glsl",
+              "hlsl",
+              "shader"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "Godot 4.0 2D pixel art",
+      "tfidf": {
+        "query": "Godot 4.0 2D pixel art",
+        "normalized_terms": [
+          "godot",
+          "2d",
+          "pixel",
+          "art"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 923,
+        "execution_time_ms": 0.795,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 578,
+            "repo_id": 290020014,
+            "rank": 1,
+            "score": 0.428502,
+            "full_name": "gdquest-demos/godot-2d-builder",
+            "name": "godot-2d-builder",
+            "url": "https://github.com/gdquest-demos/godot-2d-builder",
+            "description": "A simulation game demo made in Godot and inspired by Factorio.",
+            "language": "GDScript",
+            "stars": 579,
+            "topics": [
+              "godot",
+              "simulation"
+            ],
+            "updated_at": "2026-12-18T12:57:17Z",
+            "snippet": "A simulation game demo made in Godot and inspired by Factorio.",
+            "matched_terms": [
+              "2d",
+              "godot"
+            ]
+          },
+          {
+            "doc_id": 1433,
+            "repo_id": 1103154605,
+            "rank": 2,
+            "score": 0.402327,
+            "full_name": "Hugo-Dz/spritefusion-pixel-snapper",
+            "name": "spritefusion-pixel-snapper",
+            "url": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper",
+            "description": "A tool to snap pixels to a perfect grid. Designed to fix messy and inconsistent pixel art generated by AI.",
+            "language": "Rust",
+            "stars": 3731,
+            "topics": [
+              "game-development",
+              "gamedev",
+              "image-processing",
+              "pixel-art"
+            ],
+            "updated_at": "2026-12-23T02:29:53Z",
+            "snippet": "A tool to snap pixels to a perfect grid. Designed to fix messy and inconsistent pixel art generated by AI.",
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 1413,
+            "repo_id": 152307081,
+            "rank": 3,
+            "score": 0.385007,
+            "full_name": "PixiEditor/PixiEditor",
+            "name": "PixiEditor",
+            "url": "https://github.com/PixiEditor/PixiEditor",
+            "description": "PixiEditor is a Universal Editor for all your 2D needs",
+            "language": "C#",
+            "stars": 8209,
+            "topics": [
+              "2d",
+              "avaloniaui",
+              "csharp",
+              "dotnet-core",
+              "dotnetcore",
+              "editor",
+              "game-development",
+              "graphics",
+              "graphics-editor",
+              "linux-desktop",
+              "painting",
+              "pixel-art",
+              "pixi",
+              "procedural-drawing",
+              "procedural-generation",
+              "raster-graphics",
+              "sprites",
+              "tabs",
+              "vector-graphics"
+            ],
+            "updated_at": "2026-12-22T13:54:09Z",
+            "snippet": "PixiEditor is a Universal Editor for all your 2D needs",
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 1708,
+            "repo_id": 75202882,
+            "rank": 4,
+            "score": 0.382527,
+            "full_name": "cmilr/DeadSimple-Pixel-Perfect-Camera",
+            "name": "DeadSimple-Pixel-Perfect-Camera",
+            "url": "https://github.com/cmilr/DeadSimple-Pixel-Perfect-Camera",
+            "description": "An exceedingly easy-to-use pixel perfect orthographic camera script for 2D scenes in Unity. Punch in a few specs and you've got a working pixel perfect camera. It's that easy.",
+            "language": "C#",
+            "stars": 240,
+            "topics": [
+              "camera",
+              "camera-script",
+              "game-development",
+              "game-engine",
+              "gamedev",
+              "pixel-art",
+              "pixel-art-camera",
+              "pixel-perfect",
+              "sprites",
+              "unity",
+              "unity2d",
+              "unity3d"
+            ],
+            "updated_at": "2026-09-11T07:01:39Z",
+            "snippet": "An exceedingly easy-to-use pixel perfect orthographic camera script for 2D scenes in Unity. Punch in a few specs and you've got a working pixel perfect camera. It's that easy.",
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 452,
+            "repo_id": 202983854,
+            "rank": 5,
+            "score": 0.368073,
+            "full_name": "Orama-Interactive/Pixelorama",
+            "name": "Pixelorama",
+            "url": "https://github.com/Orama-Interactive/Pixelorama",
+            "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
+            "language": "GDScript",
+            "stars": 11529,
+            "topics": [
+              "animation",
+              "art",
+              "draw",
+              "game-development",
+              "gamedev",
+              "gdscript",
+              "godot",
+              "godot-engine",
+              "godotengine",
+              "graphics",
+              "paint",
+              "pixel",
+              "pixel-art",
+              "pixel-art-maker",
+              "pixel-editor",
+              "pixelart",
+              "pixelorama",
+              "sprite-animation",
+              "sprites",
+              "spritesheet"
+            ],
+            "updated_at": "2026-12-23T07:14:18Z",
+            "snippet": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize…",
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "Godot 4.0 2D pixel art",
+        "normalized_terms": [
+          "godot",
+          "2d",
+          "pixel",
+          "art"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 923,
+        "execution_time_ms": 0.765,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 452,
+            "repo_id": 202983854,
+            "rank": 1,
+            "score": 15.495465,
+            "full_name": "Orama-Interactive/Pixelorama",
+            "name": "Pixelorama",
+            "url": "https://github.com/Orama-Interactive/Pixelorama",
+            "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
+            "language": "GDScript",
+            "stars": 11529,
+            "topics": [
+              "animation",
+              "art",
+              "draw",
+              "game-development",
+              "gamedev",
+              "gdscript",
+              "godot",
+              "godot-engine",
+              "godotengine",
+              "graphics",
+              "paint",
+              "pixel",
+              "pixel-art",
+              "pixel-art-maker",
+              "pixel-editor",
+              "pixelart",
+              "pixelorama",
+              "sprite-animation",
+              "sprites",
+              "spritesheet"
+            ],
+            "updated_at": "2026-12-23T07:14:18Z",
+            "snippet": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize…",
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 1043,
+            "repo_id": 1305746024,
+            "rank": 2,
+            "score": 13.460194,
+            "full_name": "TMHSDigital/Free-Game-Dev-Assets",
+            "name": "Free-Game-Dev-Assets",
+            "url": "https://github.com/TMHSDigital/Free-Game-Dev-Assets",
+            "description": "Curated catalog of free, commercially usable game assets, libraries and tools. Each licence recorded from its source with the date it was read. Links only, nothing rehosted. JSON/CSV dataset and feeds.",
+            "language": "JavaScript",
+            "stars": 95,
+            "topics": [
+              "3d-models",
+              "catalog",
+              "cc0",
+              "creative-commons",
+              "dataset",
+              "free-assets",
+              "game-art",
+              "game-assets",
+              "game-development",
+              "gamedev",
+              "godot",
+              "indie-game",
+              "licensing",
+              "open-data",
+              "open-source",
+              "pixel-art",
+              "sound-effects",
+              "spdx",
+              "unity",
+              "unreal-engine"
+            ],
+            "updated_at": "2026-12-23T00:01:33Z",
+            "snippet": "Curated catalog of free, commercially usable game assets, libraries and tools. Each licence recorded from its source with the date it was read. Links only, nothing rehosted. JSON/CSV dataset and feeds.",
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 1549,
+            "repo_id": 1209910880,
+            "rank": 3,
+            "score": 13.394271,
+            "full_name": "RandallLiuXin/GodotMaker",
+            "name": "GodotMaker",
+            "url": "https://github.com/RandallLiuXin/GodotMaker",
+            "description": "Autonomous text-to-game pipeline for Godot, powered by Claude Code,Codex,Opencode",
+            "language": "Python",
+            "stars": 568,
+            "topics": [
+              "ai-agent",
+              "claude-code",
+              "claude-code-skill",
+              "codex",
+              "game-development",
+              "godot-4",
+              "text-to-game"
+            ],
+            "updated_at": "2026-12-23T07:38:30Z",
+            "snippet": "Autonomous text-to-game pipeline for Godot, powered by Claude Code,Codex,Opencode",
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 673,
+            "repo_id": 449372363,
+            "rank": 4,
+            "score": 13.281908,
+            "full_name": "spicylobstergames/shotcaller-godot",
+            "name": "shotcaller-godot",
+            "url": "https://github.com/spicylobstergames/shotcaller-godot",
+            "description": "2D top-down 1v1 MOBA with autonomous units. Design doc below 👇",
+            "language": "GDScript",
+            "stars": 306,
+            "topics": [
+              "dota2",
+              "game-engine",
+              "gdscript",
+              "godot",
+              "league-of-legends",
+              "moba",
+              "pixel-art",
+              "rts",
+              "warcraft"
+            ],
+            "updated_at": "2026-11-22T08:27:33Z",
+            "snippet": "2D top-down 1v1 MOBA with autonomous units. Design doc below 👇",
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel"
+            ]
+          },
+          {
+            "doc_id": 1433,
+            "repo_id": 1103154605,
+            "rank": 5,
+            "score": 13.207263,
+            "full_name": "Hugo-Dz/spritefusion-pixel-snapper",
+            "name": "spritefusion-pixel-snapper",
+            "url": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper",
+            "description": "A tool to snap pixels to a perfect grid. Designed to fix messy and inconsistent pixel art generated by AI.",
+            "language": "Rust",
+            "stars": 3731,
+            "topics": [
+              "game-development",
+              "gamedev",
+              "image-processing",
+              "pixel-art"
+            ],
+            "updated_at": "2026-12-23T02:29:53Z",
+            "snippet": "A tool to snap pixels to a perfect grid. Designed to fix messy and inconsistent pixel art generated by AI.",
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "Unreal Engine multiplayer networking",
+      "tfidf": {
+        "query": "Unreal Engine multiplayer networking",
+        "normalized_terms": [
+          "unreal",
+          "engine",
+          "multiplayer",
+          "networking"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 1274,
+        "execution_time_ms": 0.935,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1064,
+            "repo_id": 178231072,
+            "rank": 1,
+            "score": 0.551411,
+            "full_name": "chris-gong/gamelift-example-ue4",
+            "name": "gamelift-example-ue4",
+            "url": "https://github.com/chris-gong/gamelift-example-ue4",
+            "description": "Sample project integrating AWS GameLift with Unreal Engine",
+            "language": "C++",
+            "stars": 80,
+            "topics": [
+              "amazon-web-services",
+              "aws",
+              "client-server",
+              "cpp",
+              "csharp",
+              "flexmatch",
+              "game",
+              "game-development",
+              "gamelift",
+              "linux",
+              "multiplayer",
+              "networking",
+              "replication",
+              "tutorial",
+              "ue4",
+              "unreal-engine",
+              "unreal-engine-4",
+              "windows"
+            ],
+            "updated_at": "2026-11-29T19:34:13Z",
+            "snippet": "Sample project integrating AWS GameLift with Unreal Engine",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 965,
+            "repo_id": 482466252,
+            "rank": 2,
+            "score": 0.483173,
+            "full_name": "make-live/multiplayer",
+            "name": "multiplayer",
+            "url": "https://github.com/make-live/multiplayer",
+            "description": "An Unreal Engine 5 template for making your own Pixel Streaming multiplayer games and worlds.  Includes Gameplay Ability System, World Partition, and Online Subsystem.",
+            "language": "C++",
+            "stars": 143,
+            "topics": [
+              "game-development",
+              "metaverse",
+              "mutliplayer",
+              "unreal-engine"
+            ],
+            "updated_at": "2026-12-19T15:49:48Z",
+            "snippet": "An Unreal Engine 5 template for making your own Pixel Streaming multiplayer games and worlds. Includes Gameplay Ability System, World Partition, and Online Subsystem.",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 1026,
+            "repo_id": 890417804,
+            "rank": 3,
+            "score": 0.465677,
+            "full_name": "strayTrain/SimpleGameplayAbilitySystem",
+            "name": "SimpleGameplayAbilitySystem",
+            "url": "https://github.com/strayTrain/SimpleGameplayAbilitySystem",
+            "description": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System",
+            "language": "C++",
+            "stars": 101,
+            "topics": [
+              "ue5",
+              "unreal-engine",
+              "unreal-engine-5",
+              "unreal-engine-plugin"
+            ],
+            "updated_at": "2026-11-12T02:37:59Z",
+            "snippet": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 1436,
+            "repo_id": 32591102,
+            "rank": 4,
+            "score": 0.431135,
+            "full_name": "tomlooman/EpicSurvivalGame",
+            "name": "EpicSurvivalGame",
+            "url": "https://github.com/tomlooman/EpicSurvivalGame",
+            "description": "Third-person Survival Game for Unreal Engine (Sample Project)",
+            "language": "C++",
+            "stars": 3404,
+            "topics": [
+              "c-plus-plus",
+              "cpp",
+              "fps",
+              "game",
+              "game-development",
+              "multiplayer",
+              "survival",
+              "survivalgame",
+              "tps",
+              "tutorial",
+              "ue4",
+              "unreal-engine-4"
+            ],
+            "updated_at": "2026-12-22T11:04:35Z",
+            "snippet": "Third-person Survival Game for Unreal Engine (Sample Project)",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 947,
+            "repo_id": 379777590,
+            "rank": 5,
+            "score": 0.40448,
+            "full_name": "StudioSyndiCatCaius/OmegaGameFramework",
+            "name": "OmegaGameFramework",
+            "url": "https://github.com/StudioSyndiCatCaius/OmegaGameFramework",
+            "description": "Easy expansive gameplay framework plugin for Unreal Engine. (Abilities, Attributes, Modular Systems, Async Events, and more)",
+            "language": "C++",
+            "stars": 162,
+            "topics": [
+              "game-development",
+              "game-framework",
+              "ue4",
+              "ue5",
+              "ue5-plugin",
+              "unreal",
+              "unreal-engine",
+              "unreal-engine-4",
+              "unreal-engine-5"
+            ],
+            "updated_at": "2026-12-01T21:28:52Z",
+            "snippet": "Easy expansive gameplay framework plugin for Unreal Engine. (Abilities, Attributes, Modular Systems, Async Events, and more)",
+            "matched_terms": [
+              "engine",
+              "unreal"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "Unreal Engine multiplayer networking",
+        "normalized_terms": [
+          "unreal",
+          "engine",
+          "multiplayer",
+          "networking"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 1274,
+        "execution_time_ms": 1.03,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1064,
+            "repo_id": 178231072,
+            "rank": 1,
+            "score": 14.688175,
+            "full_name": "chris-gong/gamelift-example-ue4",
+            "name": "gamelift-example-ue4",
+            "url": "https://github.com/chris-gong/gamelift-example-ue4",
+            "description": "Sample project integrating AWS GameLift with Unreal Engine",
+            "language": "C++",
+            "stars": 80,
+            "topics": [
+              "amazon-web-services",
+              "aws",
+              "client-server",
+              "cpp",
+              "csharp",
+              "flexmatch",
+              "game",
+              "game-development",
+              "gamelift",
+              "linux",
+              "multiplayer",
+              "networking",
+              "replication",
+              "tutorial",
+              "ue4",
+              "unreal-engine",
+              "unreal-engine-4",
+              "windows"
+            ],
+            "updated_at": "2026-11-29T19:34:13Z",
+            "snippet": "Sample project integrating AWS GameLift with Unreal Engine",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 804,
+            "repo_id": 293583556,
+            "rank": 2,
+            "score": 13.930544,
+            "full_name": "tomlooman/ActionRoguelike",
+            "name": "ActionRoguelike",
+            "url": "https://github.com/tomlooman/ActionRoguelike",
+            "description": "Project Orion - Co-op Action Roguelike in Unreal Engine C++",
+            "language": "C++",
+            "stars": 4697,
+            "topics": [
+              "c-plus-plus",
+              "cpp",
+              "cpp-game",
+              "data-oriented-design",
+              "game-ai",
+              "game-development",
+              "game-networking",
+              "game-programming",
+              "gamedev",
+              "multiplayer",
+              "multiplayer-networking",
+              "netcode",
+              "roguelike",
+              "ue5",
+              "ue5-game",
+              "unreal-engine",
+              "unreal-engine-5",
+              "unrealengine",
+              "unrealengine5"
+            ],
+            "updated_at": "2026-12-22T09:11:47Z",
+            "snippet": "Project Orion - Co-op Action Roguelike in Unreal Engine C++",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 973,
+            "repo_id": 620619279,
+            "rank": 3,
+            "score": 11.690147,
+            "full_name": "islamhaqq/UnrealEngineDeepDive",
+            "name": "UnrealEngineDeepDive",
+            "url": "https://github.com/islamhaqq/UnrealEngineDeepDive",
+            "description": "A deep dive into Unreal Engine's architecture",
+            "language": null,
+            "stars": 138,
+            "topics": [
+              "game-development",
+              "ue5",
+              "unreal-engine",
+              "unreal-engine-5"
+            ],
+            "updated_at": "2026-11-02T08:17:13Z",
+            "snippet": "A deep dive into Unreal Engine's architecture",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "unreal"
+            ]
+          },
+          {
+            "doc_id": 1336,
+            "repo_id": 409447446,
+            "rank": 4,
+            "score": 11.541782,
+            "full_name": "rune/rune",
+            "name": "rune",
+            "url": "https://github.com/rune/rune",
+            "description": "Build multiplayer web games played by millions! 👾 You focus on your game, Rune handles everything else, incl. backend and networking 🚀 Make your game using JavaScript / TypeScript and any frontend web framework such as React, Svelte, Vue, Threejs, PixiJS, Phaser. You can even use plain HTML and CSS. Perfect for web devs interested in gamedev.",
+            "language": "TypeScript",
+            "stars": 439,
+            "topics": [
+              "backend",
+              "css",
+              "dusk",
+              "framework",
+              "frontend",
+              "game",
+              "game-development",
+              "game-engine",
+              "gamedev",
+              "html",
+              "javascript",
+              "multiplayer",
+              "networking",
+              "phaser",
+              "react",
+              "rune",
+              "svelte",
+              "threejs",
+              "typescript",
+              "web"
+            ],
+            "updated_at": "2026-12-23T07:06:56Z",
+            "snippet": "Build multiplayer web games played by millions! 👾 You focus on your game, Rune handles everything else, incl. backend and networking 🚀 Make your game using JavaScript / TypeScript and any frontend web framework such as React, Svelte, Vue…",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking"
+            ]
+          },
+          {
+            "doc_id": 1728,
+            "repo_id": 26162682,
+            "rank": 5,
+            "score": 11.488217,
+            "full_name": "SirFroweey/PyDark",
+            "name": "PyDark",
+            "url": "https://github.com/SirFroweey/PyDark",
+            "description": "PyDark is a 2D and Online Multiplayer video game framework written on-top of Python and PyGame.",
+            "language": "Python",
+            "stars": 220,
+            "topics": [
+              "engine",
+              "framework",
+              "game",
+              "game-development",
+              "game-engine",
+              "multiplayer",
+              "networking",
+              "pygame",
+              "python"
+            ],
+            "updated_at": "2026-10-03T23:56:35Z",
+            "snippet": "PyDark is a 2D and Online Multiplayer video game framework written on-top of Python and PyGame.",
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "C# .NET game framework",
+      "tfidf": {
+        "query": "C# .NET game framework",
+        "normalized_terms": [
+          "c#",
+          ".net",
+          "game",
+          "framework"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 1495,
+        "execution_time_ms": 1.278,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1242,
+            "repo_id": 680614317,
+            "rank": 1,
+            "score": 0.411381,
+            "full_name": "FosterFramework/Foster",
+            "name": "Foster",
+            "url": "https://github.com/FosterFramework/Foster",
+            "description": "A small C# game framework",
+            "language": "C#",
+            "stars": 903,
+            "topics": [
+              "2d",
+              "cross-platform",
+              "csharp",
+              "dotnet",
+              "game-development",
+              "game-engine",
+              "game-framework",
+              "gamedev",
+              "graphics"
+            ],
+            "updated_at": "2026-12-17T20:34:26Z",
+            "snippet": "A small C# game framework",
+            "matched_terms": [
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 1555,
+            "repo_id": 25334511,
+            "rank": 2,
+            "score": 0.364507,
+            "full_name": "UltravioletFramework/ultraviolet",
+            "name": "ultraviolet",
+            "url": "https://github.com/UltravioletFramework/ultraviolet",
+            "description": "The Ultraviolet Framework is a .NET game development framework written in C#.",
+            "language": "C#",
+            "stars": 546,
+            "topics": [
+              "c-sharp",
+              "fna",
+              "game-development",
+              "game-engine-framework",
+              "graphics",
+              "monogame",
+              "xna"
+            ],
+            "updated_at": "2026-12-15T17:42:17Z",
+            "snippet": "The Ultraviolet Framework is a .NET game development framework written in C#.",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 384,
+            "repo_id": 92625635,
+            "rank": 3,
+            "score": 0.353016,
+            "full_name": "floatinghotpot/socket.io-unity",
+            "name": "socket.io-unity",
+            "url": "https://github.com/floatinghotpot/socket.io-unity",
+            "description": "socket.io client for Unity, power game client with node.js back-end",
+            "language": null,
+            "stars": 491,
+            "topics": [
+              "game-development",
+              "json",
+              "socket-io",
+              "unity",
+              "websocket"
+            ],
+            "updated_at": "2026-12-14T22:58:18Z",
+            "snippet": "socket.io client for Unity, power game client with node.js back-end",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 1212,
+            "repo_id": 18232012,
+            "rank": 4,
+            "score": 0.341352,
+            "full_name": "Thraka/SadConsole",
+            "name": "SadConsole",
+            "url": "https://github.com/Thraka/SadConsole",
+            "description": "A .NET ascii/ansi console engine written in C# for MonoGame and SFML. Create your own text roguelike (or other) games!",
+            "language": "C#",
+            "stars": 1389,
+            "topics": [
+              "ansi",
+              "ascii",
+              "c-sharp",
+              "console",
+              "game-engine",
+              "gamedev",
+              "monogame",
+              "roguelike",
+              "sadconsole"
+            ],
+            "updated_at": "2026-12-07T19:44:26Z",
+            "snippet": "A .NET ascii/ansi console engine written in C# for MonoGame and SFML. Create your own text roguelike (or other) games!",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 947,
+            "repo_id": 379777590,
+            "rank": 5,
+            "score": 0.317231,
+            "full_name": "StudioSyndiCatCaius/OmegaGameFramework",
+            "name": "OmegaGameFramework",
+            "url": "https://github.com/StudioSyndiCatCaius/OmegaGameFramework",
+            "description": "Easy expansive gameplay framework plugin for Unreal Engine. (Abilities, Attributes, Modular Systems, Async Events, and more)",
+            "language": "C++",
+            "stars": 162,
+            "topics": [
+              "game-development",
+              "game-framework",
+              "ue4",
+              "ue5",
+              "ue5-plugin",
+              "unreal",
+              "unreal-engine",
+              "unreal-engine-4",
+              "unreal-engine-5"
+            ],
+            "updated_at": "2026-12-01T21:28:52Z",
+            "snippet": "Easy expansive gameplay framework plugin for Unreal Engine. (Abilities, Attributes, Modular Systems, Async Events, and more)",
+            "matched_terms": [
+              "framework",
+              "game"
+            ]
+          }
+        ]
+      },
+      "bm25": {
+        "query": "C# .NET game framework",
+        "normalized_terms": [
+          "c#",
+          ".net",
+          "game",
+          "framework"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 1495,
+        "execution_time_ms": 1.314,
+        "status": "ok",
+        "results": [
+          {
+            "doc_id": 1555,
+            "repo_id": 25334511,
+            "rank": 1,
+            "score": 12.847085,
+            "full_name": "UltravioletFramework/ultraviolet",
+            "name": "ultraviolet",
+            "url": "https://github.com/UltravioletFramework/ultraviolet",
+            "description": "The Ultraviolet Framework is a .NET game development framework written in C#.",
+            "language": "C#",
+            "stars": 546,
+            "topics": [
+              "c-sharp",
+              "fna",
+              "game-development",
+              "game-engine-framework",
+              "graphics",
+              "monogame",
+              "xna"
+            ],
+            "updated_at": "2026-12-15T17:42:17Z",
+            "snippet": "The Ultraviolet Framework is a .NET game development framework written in C#.",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 384,
+            "repo_id": 92625635,
+            "rank": 2,
+            "score": 12.799244,
+            "full_name": "floatinghotpot/socket.io-unity",
+            "name": "socket.io-unity",
+            "url": "https://github.com/floatinghotpot/socket.io-unity",
+            "description": "socket.io client for Unity, power game client with node.js back-end",
+            "language": null,
+            "stars": 491,
+            "topics": [
+              "game-development",
+              "json",
+              "socket-io",
+              "unity",
+              "websocket"
+            ],
+            "updated_at": "2026-12-14T22:58:18Z",
+            "snippet": "socket.io client for Unity, power game client with node.js back-end",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 168,
+            "repo_id": 35169589,
+            "rank": 3,
+            "score": 12.692864,
+            "full_name": "MonoMod/MonoMod",
+            "name": "MonoMod",
+            "url": "https://github.com/MonoMod/MonoMod",
+            "description": "C# modding swiss army knife, powered by cecil.",
+            "language": "C#",
+            "stars": 1009,
+            "topics": [
+              "c-sharp",
+              "cecil",
+              "cil",
+              "cross-platform",
+              "detours",
+              "modding",
+              "monkey-patching",
+              "mono",
+              "msil",
+              "net-framework",
+              "patching",
+              "unity"
+            ],
+            "updated_at": "2026-12-22T08:15:47Z",
+            "snippet": "C# modding swiss army knife, powered by cecil.",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 806,
+            "repo_id": 272471242,
+            "rank": 4,
+            "score": 12.624988,
+            "full_name": "nxrighthere/UnrealCLR",
+            "name": "UnrealCLR",
+            "url": "https://github.com/nxrighthere/UnrealCLR",
+            "description": "Unreal Engine .NET 6 integration",
+            "language": "C#",
+            "stars": 3303,
+            "topics": [
+              "aec",
+              "dotnet",
+              "game-development",
+              "game-framework",
+              "gamedev",
+              "plugin",
+              "unreal-engine",
+              "unreal-engine-4",
+              "unreal-engine-5"
+            ],
+            "updated_at": "2026-12-18T02:16:11Z",
+            "snippet": "Unreal Engine .NET 6 integration",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          },
+          {
+            "doc_id": 1212,
+            "repo_id": 18232012,
+            "rank": 5,
+            "score": 12.532172,
+            "full_name": "Thraka/SadConsole",
+            "name": "SadConsole",
+            "url": "https://github.com/Thraka/SadConsole",
+            "description": "A .NET ascii/ansi console engine written in C# for MonoGame and SFML. Create your own text roguelike (or other) games!",
+            "language": "C#",
+            "stars": 1389,
+            "topics": [
+              "ansi",
+              "ascii",
+              "c-sharp",
+              "console",
+              "game-engine",
+              "gamedev",
+              "monogame",
+              "roguelike",
+              "sadconsole"
+            ],
+            "updated_at": "2026-12-07T19:44:26Z",
+            "snippet": "A .NET ascii/ansi console engine written in C# for MonoGame and SFML. Create your own text roguelike (or other) games!",
+            "matched_terms": [
+              ".net",
+              "c#",
+              "framework",
+              "game"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "   ",
+      "tfidf": {
+        "query": "   ",
+        "normalized_terms": [],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 0,
+        "execution_time_ms": 0.007,
+        "status": "empty_query",
+        "results": []
+      },
+      "bm25": {
+        "query": "   ",
+        "normalized_terms": [],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 0,
+        "execution_time_ms": 0.005,
+        "status": "empty_query",
+        "results": []
+      }
+    },
+    {
+      "query": "how to in the of",
+      "tfidf": {
+        "query": "how to in the of",
+        "normalized_terms": [],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 0,
+        "execution_time_ms": 0.019,
+        "status": "empty_query",
+        "results": []
+      },
+      "bm25": {
+        "query": "how to in the of",
+        "normalized_terms": [],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 0,
+        "execution_time_ms": 0.014,
+        "status": "empty_query",
+        "results": []
+      }
+    },
+    {
+      "query": "xyzzynonexistenttoken999",
+      "tfidf": {
+        "query": "xyzzynonexistenttoken999",
+        "normalized_terms": [
+          "xyzzynonexistenttoken999"
+        ],
+        "model": "tfidf",
+        "top_k": 5,
+        "total_matched": 0,
+        "execution_time_ms": 0.025,
+        "status": "no_results",
+        "results": []
+      },
+      "bm25": {
+        "query": "xyzzynonexistenttoken999",
+        "normalized_terms": [
+          "xyzzynonexistenttoken999"
+        ],
+        "model": "bm25",
+        "top_k": 5,
+        "total_matched": 0,
+        "execution_time_ms": 0.02,
+        "status": "no_results",
+        "results": []
+      }
+    }
+  ]
+}

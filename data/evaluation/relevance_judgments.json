@@ -1,0 +1,1508 @@
+{
+  "schema_version": "1.0",
+  "key_type": "repo_id",
+  "updated_at": "2026-12-23T12:29:14.112156+00:00",
+  "frozen": false,
+  "relevance_criteria": {
+    "1": "Relevant: README directly explains, implements, or serves as technical documentation for the query topic.",
+    "0": "Not relevant: off-topic, wrong game engine when query specifies one, too generic, or mentions term only incidentally."
+  },
+  "total_judgments": 299,
+  "judgments": [
+    {
+      "query_id": "q01",
+      "repo_id": 37736024,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 59258944,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 60031614,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 85134784,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 102166559,
+      "relevance": 1
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 102653337,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 103733805,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 107817727,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 134061878,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 279447394,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 293583556,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 468841487,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 514702502,
+      "relevance": 0
+    },
+    {
+      "query_id": "q01",
+      "repo_id": 633207270,
+      "relevance": 1
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 12849977,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 37672572,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 99032606,
+      "relevance": 1
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 135931023,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 184327208,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 186104718,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 195289778,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 226368168,
+      "relevance": 1
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 290020014,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 325070835,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 434983318,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 452207173,
+      "relevance": 0
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 503361322,
+      "relevance": 1
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 521824426,
+      "relevance": 1
+    },
+    {
+      "query_id": "q02",
+      "repo_id": 613697580,
+      "relevance": 0
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 17873382,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 53688054,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 60031614,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 102653337,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 124523395,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 133339813,
+      "relevance": 0
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 182022786,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 182180180,
+      "relevance": 0
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 252572653,
+      "relevance": 0
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 323039253,
+      "relevance": 0
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 432402415,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 450453231,
+      "relevance": 1
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 556157877,
+      "relevance": 0
+    },
+    {
+      "query_id": "q03",
+      "repo_id": 909916452,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 19118434,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 21068958,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 32591102,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 52400982,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 105180231,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 143963119,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 147021312,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 161335349,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 272471242,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 284080437,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 285412527,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 290421800,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 531934950,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 614368458,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 630492529,
+      "relevance": 1
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 661361157,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 837543581,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 890417804,
+      "relevance": 0
+    },
+    {
+      "query_id": "q04",
+      "repo_id": 1003776881,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 1760351,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 66275886,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 89869072,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 93882897,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 98410578,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 102559301,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 106167869,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 149930721,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 184327208,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 186064737,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 244465198,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 252505912,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 274364316,
+      "relevance": 1
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 484150730,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 595348416,
+      "relevance": 0
+    },
+    {
+      "query_id": "q05",
+      "repo_id": 1275327182,
+      "relevance": 1
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 44860572,
+      "relevance": 1
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 45805336,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 77488720,
+      "relevance": 1
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 102904613,
+      "relevance": 1
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 133339813,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 150378677,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 167427213,
+      "relevance": 1
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 251574086,
+      "relevance": 1
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 507457883,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 707151216,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 812402421,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 830396015,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 950564038,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 959123498,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 1136752401,
+      "relevance": 0
+    },
+    {
+      "query_id": "q06",
+      "repo_id": 1217551679,
+      "relevance": 1
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 30558960,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 75202882,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 139566372,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 152307081,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 185016938,
+      "relevance": 1
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 202851729,
+      "relevance": 1
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 202983854,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 268041492,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 290020014,
+      "relevance": 1
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 409749889,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 412913066,
+      "relevance": 1
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 474759499,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 978847997,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 1103154605,
+      "relevance": 1
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 1209910880,
+      "relevance": 0
+    },
+    {
+      "query_id": "q07",
+      "repo_id": 1305746024,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 32591102,
+      "relevance": 1
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 105180231,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 116385203,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 173599843,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 178231072,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 188085654,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 260955344,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 293583556,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 379777590,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 451141903,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 482466252,
+      "relevance": 1
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 530431398,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 538119283,
+      "relevance": 1
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 588819269,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 620619279,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 784712711,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 844252686,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 890417804,
+      "relevance": 0
+    },
+    {
+      "query_id": "q08",
+      "repo_id": 929429598,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 18232012,
+      "relevance": 1
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 23020943,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 25334511,
+      "relevance": 1
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 35169589,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 53688054,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 76100575,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 85928537,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 92625635,
+      "relevance": 1
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 272471242,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 378910495,
+      "relevance": 1
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 379777590,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 538118306,
+      "relevance": 0
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 551002687,
+      "relevance": 1
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 680614317,
+      "relevance": 1
+    },
+    {
+      "query_id": "q09",
+      "repo_id": 833054804,
+      "relevance": 1
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 14099848,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 32731923,
+      "relevance": 1
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 59200808,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 61478755,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 89869072,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 91954630,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 98776782,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 134229985,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 134417838,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 169713164,
+      "relevance": 1
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 194402467,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 220988542,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 286360560,
+      "relevance": 0
+    },
+    {
+      "query_id": "q10",
+      "repo_id": 1498438986,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 61415047,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 154901305,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 168920107,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 186878530,
+      "relevance": 1
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 271935894,
+      "relevance": 1
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 288975305,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 451141903,
+      "relevance": 1
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 583997173,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 590492234,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 1060237526,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 1452566697,
+      "relevance": 0
+    },
+    {
+      "query_id": "q11",
+      "repo_id": 1498463496,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 21077642,
+      "relevance": 1
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 131351838,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 256584909,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 332417764,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 379777590,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 427804607,
+      "relevance": 1
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 486478918,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 502662129,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 510414564,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 530431398,
+      "relevance": 1
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 576719801,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 593064749,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 633207332,
+      "relevance": 1
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 633207414,
+      "relevance": 1
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 746999130,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 763777608,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 784712711,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 880625324,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 890417804,
+      "relevance": 0
+    },
+    {
+      "query_id": "q12",
+      "repo_id": 1051990253,
+      "relevance": 0
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 25112594,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 61088333,
+      "relevance": 0
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 64878445,
+      "relevance": 0
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 68723646,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 94944047,
+      "relevance": 0
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 119387334,
+      "relevance": 0
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 144020905,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 189371379,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 450800670,
+      "relevance": 0
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 584453509,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 648678312,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 747991283,
+      "relevance": 1
+    },
+    {
+      "query_id": "q13",
+      "repo_id": 826424575,
+      "relevance": 1
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 1597789,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 10272113,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 54445812,
+      "relevance": 1
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 63063947,
+      "relevance": 1
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 68141494,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 139566372,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 148888218,
+      "relevance": 1
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 196214773,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 216075640,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 346839766,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 395341383,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 497570733,
+      "relevance": 1
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 614368458,
+      "relevance": 0
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 634687604,
+      "relevance": 1
+    },
+    {
+      "query_id": "q14",
+      "repo_id": 933482999,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 91954630,
+      "relevance": 1
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 102166559,
+      "relevance": 1
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 113025963,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 119387334,
+      "relevance": 1
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 139566372,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 152307081,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 156225583,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 293038697,
+      "relevance": 1
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 307580320,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 323809684,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 339266014,
+      "relevance": 1
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 401345396,
+      "relevance": 0
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 619405809,
+      "relevance": 1
+    },
+    {
+      "query_id": "q15",
+      "repo_id": 718735311,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 97911812,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 106561541,
+      "relevance": 1
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 178191553,
+      "relevance": 1
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 186986904,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 243219457,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 289462532,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 290172249,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 332417764,
+      "relevance": 1
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 471165639,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 498025583,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 511310930,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 527166483,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 562240110,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 675135246,
+      "relevance": 0
+    },
+    {
+      "query_id": "q16",
+      "repo_id": 1001782883,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 32591102,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 65730336,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 80252747,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 90838984,
+      "relevance": 1
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 102359269,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 105180231,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 293583556,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 322914142,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 388165201,
+      "relevance": 1
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 427804607,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 499998920,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 630492529,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 633179480,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 633207414,
+      "relevance": 1
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 890417804,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 1050388750,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 1177696970,
+      "relevance": 1
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 1188602158,
+      "relevance": 0
+    },
+    {
+      "query_id": "q18",
+      "repo_id": 1340714994,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 66906970,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 77808513,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 78570728,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 85928537,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 91833604,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 107817727,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 167427213,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 245703592,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 279447394,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 284457064,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 324561096,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 460851779,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 512809615,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 612542289,
+      "relevance": 0
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 929429598,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 1419746236,
+      "relevance": 1
+    },
+    {
+      "query_id": "q19",
+      "repo_id": 1498453148,
+      "relevance": 1
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 21068958,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 53746957,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 59200808,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 59258944,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 63982500,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 70403001,
+      "relevance": 1
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 84652338,
+      "relevance": 1
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 141280094,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 147511824,
+      "relevance": 1
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 183822235,
+      "relevance": 1
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 220988542,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 444539227,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 459493754,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 472083711,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 484150730,
+      "relevance": 0
+    },
+    {
+      "query_id": "q20",
+      "repo_id": 641642614,
+      "relevance": 0
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "domain": "Game Development",
+  "queries": [
+    {
+      "query_id": "q01",
+      "query_text": "How to implement Object Pooling in Unity?",
+      "category": "natural_language",
+      "domain": "unity",
+      "notes": "Canonical project example query"
+    },
+    {
+      "query_id": "q02",
+      "query_text": "A* pathfinding in Godot",
+      "category": "keyword",
+      "domain": "godot",
+      "notes": "Tests preserved a* token"
+    },
+    {
+      "query_id": "q03",
+      "query_text": "ECS architecture",
+      "category": "keyword",
+      "domain": "game-engine",
+      "notes": "Broad pattern query"
+    },
+    {
+      "query_id": "q04",
+      "query_text": "C++ memory management game engine",
+      "category": "technical_term",
+      "domain": "game-engine",
+      "notes": "Tests preserved c++ token"
+    },
+    {
+      "query_id": "q05",
+      "query_text": "custom HLSL GLSL water shader",
+      "category": "technical_term",
+      "domain": "shaders",
+      "notes": "Shader language keywords"
+    },
+    {
+      "query_id": "q06",
+      "query_text": "How to create state machine AI in Unity?",
+      "category": "natural_language",
+      "domain": "unity",
+      "notes": "AI pattern in Unity"
+    },
+    {
+      "query_id": "q07",
+      "query_text": "Godot 4.0 2D pixel art platformer",
+      "category": "keyword",
+      "domain": "godot",
+      "notes": "Tests pure-number stripping + 2d preservation"
+    },
+    {
+      "query_id": "q08",
+      "query_text": "Unreal Engine multiplayer networking replication",
+      "category": "keyword",
+      "domain": "unreal-engine",
+      "notes": "Networking in Unreal"
+    },
+    {
+      "query_id": "q09",
+      "query_text": "C# .NET game framework",
+      "category": "technical_term",
+      "domain": "game-development",
+      "notes": "Tests c# and .net tokens"
+    },
+    {
+      "query_id": "q10",
+      "query_text": "How to optimize draw calls and batching in shaders?",
+      "category": "natural_language",
+      "domain": "shaders",
+      "notes": "Shader performance question"
+    },
+    {
+      "query_id": "q11",
+      "query_text": "ray tracing global illumination vulkan",
+      "category": "technical_term",
+      "domain": "shaders",
+      "notes": "Advanced graphics rendering"
+    },
+    {
+      "query_id": "q12",
+      "query_text": "Unreal Engine inventory system plugin",
+      "category": "keyword",
+      "domain": "unreal-engine",
+      "notes": "Gameplay plugin query"
+    },
+    {
+      "query_id": "q13",
+      "query_text": "procedural dungeon generation algorithm",
+      "category": "keyword",
+      "domain": "game-development",
+      "notes": "Procedural content generation"
+    },
+    {
+      "query_id": "q14",
+      "query_text": "How to integrate physics collision detection in a 2D game engine?",
+      "category": "natural_language",
+      "domain": "game-engine",
+      "notes": "Physics & collision question"
+    },
+    {
+      "query_id": "q15",
+      "query_text": "Unity timeline procedural animation",
+      "category": "keyword",
+      "domain": "unity",
+      "notes": "Animation tooling in Unity"
+    },
+    {
+      "query_id": "q16",
+      "query_text": "Godot GDExtension C++ Rust bindings",
+      "category": "technical_term",
+      "domain": "godot",
+      "notes": "Native extensions in Godot"
+    },
+    {
+      "query_id": "q17",
+      "query_text": "dialogue system visual novel branching narrative",
+      "category": "keyword",
+      "domain": "game-development",
+      "notes": "Narrative / RPG tooling"
+    },
+    {
+      "query_id": "q18",
+      "query_text": "Unreal Engine Blueprint C++ behavior tree",
+      "category": "technical_term",
+      "domain": "unreal-engine",
+      "notes": "Unreal AI architecture"
+    },
+    {
+      "query_id": "q19",
+      "query_text": "How to build a custom UI framework for Unity games?",
+      "category": "natural_language",
+      "domain": "unity",
+      "notes": "Tests preserved ui token"
+    },
+    {
+      "query_id": "q20",
+      "query_text": "deferred rendering PBR post processing shader",
+      "category": "technical_term",
+      "domain": "shaders",
+      "notes": "Rendering pipeline terminology"
+    }
+  ]
+}

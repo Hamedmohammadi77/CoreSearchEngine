@@ -1,0 +1,1803 @@
+{
+  "lowest_ap_both_models": [
+    {
+      "query_id": "q17",
+      "query_text": "dialogue system visual novel branching narrative",
+      "ap_tfidf": 0.0,
+      "ap_bm25": 0.0,
+      "delta_bm25_minus_tfidf": 0.0,
+      "winner": "tie",
+      "num_relevant": 0,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 223668444,
+            "full_name": "mert-dev-acc/NodeBasedDialogueSystem",
+            "score": 0.6957,
+            "doc_length": 125,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "narrative",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Node Based Dialogue System for Unity"
+          },
+          {
+            "rank": 2,
+            "repo_id": 1141763268,
+            "full_name": "janikowski-dev/Chronicle",
+            "score": 0.6736,
+            "doc_length": 279,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "narrative",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Narration-driven game toolkit: dialogue graphs, custom rules, character management and cinematic timeline."
+          },
+          {
+            "rank": 3,
+            "repo_id": 452207173,
+            "full_name": "nathanhoad/godot_dialogue_manager",
+            "score": 0.6706,
+            "doc_length": 97,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "system"
+            ],
+            "relevant": 0,
+            "description": "A powerful nonlinear dialogue system for Godot"
+          },
+          {
+            "rank": 4,
+            "repo_id": 1498467329,
+            "full_name": "woods6205/ren-py-8",
+            "score": 0.614,
+            "doc_length": 503,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "narrative",
+              "novel",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom di"
+          },
+          {
+            "rank": 5,
+            "repo_id": 756905508,
+            "full_name": "Rubonnek/dialogue-engine",
+            "score": 0.5578,
+            "doc_length": 230,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "system"
+            ],
+            "relevant": 0,
+            "description": "A powerful yet minimalistic dialogue engine for the Godot Game Engine"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 1498467329,
+            "full_name": "woods6205/ren-py-8",
+            "score": 33.9561,
+            "doc_length": 503,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "narrative",
+              "novel",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom di"
+          },
+          {
+            "rank": 2,
+            "repo_id": 312285429,
+            "full_name": "rakugoteam/VisualNovelKit",
+            "score": 27.8128,
+            "doc_length": 388,
+            "matched_terms": [
+              "dialogue",
+              "narrative",
+              "novel",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Combo of addons + template to create visual novels in Godot inspired by Ren'Py"
+          },
+          {
+            "rank": 3,
+            "repo_id": 1141763268,
+            "full_name": "janikowski-dev/Chronicle",
+            "score": 27.6843,
+            "doc_length": 279,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "narrative",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Narration-driven game toolkit: dialogue graphs, custom rules, character management and cinematic timeline."
+          },
+          {
+            "rank": 4,
+            "repo_id": 422838234,
+            "full_name": "rakugoteam/Rakugo-Dialogue-System",
+            "score": 27.3578,
+            "doc_length": 303,
+            "matched_terms": [
+              "dialogue",
+              "narrative",
+              "novel",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Inspired by Ren'Py, Rakugo is a project aiming to provide a way to make narrative-based games on Godot easily. Simplify your project, if it "
+          },
+          {
+            "rank": 5,
+            "repo_id": 223668444,
+            "full_name": "mert-dev-acc/NodeBasedDialogueSystem",
+            "score": 26.786,
+            "doc_length": 125,
+            "matched_terms": [
+              "branching",
+              "dialogue",
+              "narrative",
+              "system",
+              "visual"
+            ],
+            "relevant": 0,
+            "description": "Node Based Dialogue System for Unity"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q12",
+      "query_text": "Unreal Engine inventory system plugin",
+      "ap_tfidf": 0.270476,
+      "ap_bm25": 0.063228,
+      "delta_bm25_minus_tfidf": -0.207248,
+      "winner": "tfidf",
+      "num_relevant": 5,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 890417804,
+            "full_name": "strayTrain/SimpleGameplayAbilitySystem",
+            "score": 0.6891,
+            "doc_length": 72,
+            "matched_terms": [
+              "engine",
+              "plugin",
+              "system",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System"
+          },
+          {
+            "rank": 2,
+            "repo_id": 784712711,
+            "full_name": "daftsoftware/DaftMover",
+            "score": 0.5813,
+            "doc_length": 50,
+            "matched_terms": [
+              "engine",
+              "plugin",
+              "system",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Custom Movement using Mover on Unreal Engine 5."
+          },
+          {
+            "rank": 3,
+            "repo_id": 530431398,
+            "full_name": "FrozenStormInteractive/Unreal-Batch-Rename-Tool",
+            "score": 0.5773,
+            "doc_length": 62,
+            "matched_terms": [
+              "engine",
+              "plugin",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "A plugin to rename multiple assets quickly with a set of naming rules"
+          },
+          {
+            "rank": 4,
+            "repo_id": 379777590,
+            "full_name": "StudioSyndiCatCaius/OmegaGameFramework",
+            "score": 0.5638,
+            "doc_length": 70,
+            "matched_terms": [
+              "engine",
+              "plugin",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Easy expansive gameplay framework plugin for Unreal Engine. (Abilities, Attributes, Modular Systems, Async Events, and more)"
+          },
+          {
+            "rank": 5,
+            "repo_id": 510414564,
+            "full_name": "Sixze/FabulousUtility",
+            "score": 0.5337,
+            "doc_length": 62,
+            "matched_terms": [
+              "engine",
+              "plugin",
+              "system",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "A collection of utility functions, nodes and other things that can come in handy in Unreal Engine projects of any type."
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 593064749,
+            "full_name": "hfjooste/UltimateStarterKit",
+            "score": 14.4519,
+            "doc_length": 568,
+            "matched_terms": [
+              "engine",
+              "inventory",
+              "plugin",
+              "system",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "The Ultimate Starter Kit plugin to speed up development of Unreal Engine games"
+          },
+          {
+            "rank": 2,
+            "repo_id": 502662129,
+            "full_name": "peter-kish/gloot",
+            "score": 12.918,
+            "doc_length": 683,
+            "matched_terms": [
+              "engine",
+              "inventory",
+              "plugin",
+              "system"
+            ],
+            "relevant": 0,
+            "description": "A universal inventory system for the Godot game engine."
+          },
+          {
+            "rank": 3,
+            "repo_id": 576719801,
+            "full_name": "expressobits/inventory-system",
+            "score": 12.7024,
+            "doc_length": 220,
+            "matched_terms": [
+              "inventory",
+              "plugin",
+              "system"
+            ],
+            "relevant": 0,
+            "description": "Modular inventory system for godot 4 with nodes, compatible with multiplayer, separate logic from the UI, Using items as separate resources."
+          },
+          {
+            "rank": 4,
+            "repo_id": 21077642,
+            "full_name": "ufna/VaRest",
+            "score": 12.5403,
+            "doc_length": 1117,
+            "matched_terms": [
+              "engine",
+              "inventory",
+              "plugin",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "AI-friendly C++ networking for Unreal Engine since 2014. HTTP, JSON, WebSocket, Socket.IO, WebRTC, offline queue and an in-editor Network In"
+          },
+          {
+            "rank": 5,
+            "repo_id": 486478918,
+            "full_name": "alfredbaudisch/GodotDynamicInventorySystem",
+            "score": 11.0456,
+            "doc_length": 415,
+            "matched_terms": [
+              "engine",
+              "inventory",
+              "system"
+            ],
+            "relevant": 0,
+            "description": "Godot's fully dynamic inventory system, UI with infinite scrolling, item categories, equipment slots, database of items, inspired by Zelda B"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q18",
+      "query_text": "Unreal Engine Blueprint C++ behavior tree",
+      "ap_tfidf": 0.309524,
+      "ap_bm25": 0.125091,
+      "delta_bm25_minus_tfidf": -0.184433,
+      "winner": "tfidf",
+      "num_relevant": 5,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 105180231,
+            "full_name": "tomlooman/SimpleFPSTemplate",
+            "score": 0.5972,
+            "doc_length": 68,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Simple C++ FPS Template for Unreal Engine"
+          },
+          {
+            "rank": 2,
+            "repo_id": 90838984,
+            "full_name": "BitReign/CensoredUE4",
+            "score": 0.5883,
+            "doc_length": 69,
+            "matched_terms": [
+              "blueprint",
+              "engine",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "World space area censoring solution for Unreal Engine 4. It is using blueprint actor for censoring and can be attached to any other blueprin"
+          },
+          {
+            "rank": 3,
+            "repo_id": 80252747,
+            "full_name": "hiperbou/kotlin-unreal",
+            "score": 0.5683,
+            "doc_length": 217,
+            "matched_terms": [
+              "behavior",
+              "blueprint",
+              "c++",
+              "engine",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "kotlin-unreal: Use the amazing Kotlin language with Unreal Engine 4 and 5"
+          },
+          {
+            "rank": 4,
+            "repo_id": 388165201,
+            "full_name": "Joined-Forces/klee",
+            "score": 0.5312,
+            "doc_length": 49,
+            "matched_terms": [
+              "blueprint",
+              "engine",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "A standalone Unreal Engine Blueprint visualizer for the web"
+          },
+          {
+            "rank": 5,
+            "repo_id": 890417804,
+            "full_name": "strayTrain/SimpleGameplayAbilitySystem",
+            "score": 0.4961,
+            "doc_length": 72,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 65730336,
+            "full_name": "UnrealCourse/05_TestingGrounds",
+            "score": 18.2929,
+            "doc_length": 1848,
+            "matched_terms": [
+              "behavior",
+              "blueprint",
+              "c++",
+              "engine",
+              "tree",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "A Hunger-Games inspired FPS with large outdoor terrains. Advanced AI, basic networking, pickups, skeletal meshes, checkpoints and more. (ref"
+          },
+          {
+            "rank": 2,
+            "repo_id": 1188602158,
+            "full_name": "pirua-game/ai_game_base_analysis_cli_mcp_tool",
+            "score": 17.995,
+            "doc_length": 1228,
+            "matched_terms": [
+              "behavior",
+              "blueprint",
+              "c++",
+              "engine",
+              "tree",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Game Codebase Analysis AI Agentic Tool"
+          },
+          {
+            "rank": 3,
+            "repo_id": 80252747,
+            "full_name": "hiperbou/kotlin-unreal",
+            "score": 16.3755,
+            "doc_length": 217,
+            "matched_terms": [
+              "behavior",
+              "blueprint",
+              "c++",
+              "engine",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "kotlin-unreal: Use the amazing Kotlin language with Unreal Engine 4 and 5"
+          },
+          {
+            "rank": 4,
+            "repo_id": 630492529,
+            "full_name": "MrRobinOfficial/Guide-UnrealEngine",
+            "score": 16.2612,
+            "doc_length": 16624,
+            "matched_terms": [
+              "behavior",
+              "blueprint",
+              "c++",
+              "engine",
+              "tree",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "This repository is designed to help developers learn how to get started with Unreal Engine and C++."
+          },
+          {
+            "rank": 5,
+            "repo_id": 499998920,
+            "full_name": "mushe/UnrealVFXCollection",
+            "score": 15.949,
+            "doc_length": 240,
+            "matched_terms": [
+              "behavior",
+              "blueprint",
+              "engine",
+              "tree",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Collection of Unreal Engine 5 visual effects I made. the aim of this project is to cover \"patterns of how to implement\" , and it's an experi"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q08",
+      "query_text": "Unreal Engine multiplayer networking replication",
+      "ap_tfidf": 0.355072,
+      "ap_bm25": 0.131194,
+      "delta_bm25_minus_tfidf": -0.223879,
+      "winner": "tfidf",
+      "num_relevant": 3,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 178231072,
+            "full_name": "chris-gong/gamelift-example-ue4",
+            "score": 0.6776,
+            "doc_length": 76,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "replication",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Sample project integrating AWS GameLift with Unreal Engine"
+          },
+          {
+            "rank": 2,
+            "repo_id": 482466252,
+            "full_name": "make-live/multiplayer",
+            "score": 0.4832,
+            "doc_length": 143,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "An Unreal Engine 5 template for making your own Pixel Streaming multiplayer games and worlds.  Includes Gameplay Ability System, World Parti"
+          },
+          {
+            "rank": 3,
+            "repo_id": 890417804,
+            "full_name": "strayTrain/SimpleGameplayAbilitySystem",
+            "score": 0.4657,
+            "doc_length": 72,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System"
+          },
+          {
+            "rank": 4,
+            "repo_id": 32591102,
+            "full_name": "tomlooman/EpicSurvivalGame",
+            "score": 0.4311,
+            "doc_length": 157,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "Third-person Survival Game for Unreal Engine (Sample Project)"
+          },
+          {
+            "rank": 5,
+            "repo_id": 379777590,
+            "full_name": "StudioSyndiCatCaius/OmegaGameFramework",
+            "score": 0.4045,
+            "doc_length": 70,
+            "matched_terms": [
+              "engine",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Easy expansive gameplay framework plugin for Unreal Engine. (Abilities, Attributes, Modular Systems, Async Events, and more)"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 178231072,
+            "full_name": "chris-gong/gamelift-example-ue4",
+            "score": 21.2809,
+            "doc_length": 76,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "replication",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Sample project integrating AWS GameLift with Unreal Engine"
+          },
+          {
+            "rank": 2,
+            "repo_id": 620619279,
+            "full_name": "islamhaqq/UnrealEngineDeepDive",
+            "score": 16.7332,
+            "doc_length": 3978,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "replication",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "A deep dive into Unreal Engine's architecture"
+          },
+          {
+            "rank": 3,
+            "repo_id": 188085654,
+            "full_name": "JanSeliv/Bomber",
+            "score": 16.2945,
+            "doc_length": 929,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "replication",
+              "unreal"
+            ],
+            "relevant": 0,
+            "description": "Complete Steam multiplayer game with Game Feature Plugins modding in UE5.7"
+          },
+          {
+            "rank": 4,
+            "repo_id": 538119283,
+            "full_name": "JediKnightChan/EternalCrusadeResurrection",
+            "score": 15.8135,
+            "doc_length": 516,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "replication",
+              "unreal"
+            ],
+            "relevant": 1,
+            "description": "Unreal Engine 5 multiplayer shooter C++ project, resurrection of Warhammer 40K: Eternal Crusade. Developed using \"UE best practices\" from Ly"
+          },
+          {
+            "rank": 5,
+            "repo_id": 588819269,
+            "full_name": "grazianobolla/godot-monke-net",
+            "score": 15.5824,
+            "doc_length": 367,
+            "matched_terms": [
+              "engine",
+              "multiplayer",
+              "networking",
+              "replication"
+            ],
+            "relevant": 0,
+            "description": "Client/Server Authoritative Multiplayer Addon for the Godot Engine"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q20",
+      "query_text": "deferred rendering PBR post processing shader",
+      "ap_tfidf": 0.117596,
+      "ap_bm25": 0.3875,
+      "delta_bm25_minus_tfidf": 0.269904,
+      "winner": "bm25",
+      "num_relevant": 4,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 59258944,
+            "full_name": "keijiro/KinoMotion",
+            "score": 0.5971,
+            "doc_length": 59,
+            "matched_terms": [
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "Motion blur post-processing effect for Unity"
+          },
+          {
+            "rank": 2,
+            "repo_id": 459493754,
+            "full_name": "rtarun9/Helios",
+            "score": 0.5242,
+            "doc_length": 347,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "DirectX12 Graphics renderer used for implementing rendering techniques such as PBR / IBL, Deferred Shading, SSAO, Bloom, Shadow Mapping, etc"
+          },
+          {
+            "rank": 3,
+            "repo_id": 484150730,
+            "full_name": "yunoda-3DCG/Simple-CRT-Shader",
+            "score": 0.4742,
+            "doc_length": 102,
+            "matched_terms": [
+              "post",
+              "processing",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "Old style television effect for Unity"
+          },
+          {
+            "rank": 4,
+            "repo_id": 444539227,
+            "full_name": "MirzaBeig/Post-Processing-Scan",
+            "score": 0.4637,
+            "doc_length": 160,
+            "matched_terms": [
+              "post",
+              "processing",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "A 3D scan/sonar-like post-processing effect for Unity. Essentially a visualization of a spherical signed distance field (SDF)."
+          },
+          {
+            "rank": 5,
+            "repo_id": 641642614,
+            "full_name": "MirzaBeig/Post-Processing-Wireframe-Outlines",
+            "score": 0.4542,
+            "doc_length": 109,
+            "matched_terms": [
+              "post",
+              "processing",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "A simple post-processing outline effect that uses depth-based edge detection."
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 459493754,
+            "full_name": "rtarun9/Helios",
+            "score": 24.9885,
+            "doc_length": 347,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "DirectX12 Graphics renderer used for implementing rendering techniques such as PBR / IBL, Deferred Shading, SSAO, Bloom, Shadow Mapping, etc"
+          },
+          {
+            "rank": 2,
+            "repo_id": 63982500,
+            "full_name": "htmlboss/OpenGL-Renderer",
+            "score": 21.2688,
+            "doc_length": 214,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "Modern OpenGL renderer written in C++17"
+          },
+          {
+            "rank": 3,
+            "repo_id": 53746957,
+            "full_name": "JoshuaSenouf/gl-engine",
+            "score": 20.888,
+            "doc_length": 331,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering"
+            ],
+            "relevant": 0,
+            "description": "Rendering Engine using C++ and OpenGL"
+          },
+          {
+            "rank": 4,
+            "repo_id": 84652338,
+            "full_name": "polymonster/pmtech",
+            "score": 20.405,
+            "doc_length": 247,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 1,
+            "description": "Lightweight, multi-platform, data-oriented game engine."
+          },
+          {
+            "rank": 5,
+            "repo_id": 147511824,
+            "full_name": "Angelo1211/HybridRenderingEngine",
+            "score": 18.6811,
+            "doc_length": 903,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 1,
+            "description": "Clustered Forward/Deferred renderer with Physically Based Shading, Image Based Lighting and a whole lot of OpenGL."
+          }
+        ]
+      }
+    }
+  ],
+  "largest_bm25_wins": [
+    {
+      "query_id": "q10",
+      "query_text": "How to optimize draw calls and batching in shaders?",
+      "ap_tfidf": 0.196429,
+      "ap_bm25": 0.625,
+      "delta_bm25_minus_tfidf": 0.428571,
+      "winner": "bm25",
+      "num_relevant": 2,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 98776782,
+            "full_name": "chenjd/Render-Crowd-Of-Animated-Characters",
+            "score": 0.3197,
+            "doc_length": 236,
+            "matched_terms": [
+              "calls",
+              "draw"
+            ],
+            "relevant": 0,
+            "description": "Animation Baker and Instancing for Animated Characters: Using GPU to implement large-amount animation characters rendering. The animation ma"
+          },
+          {
+            "rank": 2,
+            "repo_id": 134229985,
+            "full_name": "gkjohnson/threejs-sandbox",
+            "score": 0.2406,
+            "doc_length": 134,
+            "matched_terms": [
+              "draw",
+              "optimize",
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "Set of experiments and extensions to THREE.js."
+          },
+          {
+            "rank": 3,
+            "repo_id": 59200808,
+            "full_name": "gan74/Yave",
+            "score": 0.2404,
+            "doc_length": 128,
+            "matched_terms": [
+              "batching",
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "Yet Another Vulkan Engine"
+          },
+          {
+            "rank": 4,
+            "repo_id": 89869072,
+            "full_name": "houmain/gpupad",
+            "score": 0.2357,
+            "doc_length": 565,
+            "matched_terms": [
+              "calls",
+              "draw",
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "A flexible GLSL and HLSL shader editor and IDE."
+          },
+          {
+            "rank": 5,
+            "repo_id": 134417838,
+            "full_name": "jagracar/webgl-shader-examples",
+            "score": 0.2254,
+            "doc_length": 47,
+            "matched_terms": [
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "Some simple examples of WebGL shaders"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 169713164,
+            "full_name": "cinight/CustomSRP",
+            "score": 14.4749,
+            "doc_length": 344,
+            "matched_terms": [
+              "batching",
+              "draw",
+              "shaders"
+            ],
+            "relevant": 1,
+            "description": "Many mini-custom-SRPs showing how to achieve different things when creating your own SRP. Only SRP Core package is needed."
+          },
+          {
+            "rank": 2,
+            "repo_id": 194402467,
+            "full_name": "radiatoryang/hedera",
+            "score": 14.127,
+            "doc_length": 273,
+            "matched_terms": [
+              "batching",
+              "calls",
+              "draw",
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "paint 3D ivy in the Unity Editor, watch procedurally generated meshes simulate growth and clinging in real-time"
+          },
+          {
+            "rank": 3,
+            "repo_id": 134229985,
+            "full_name": "gkjohnson/threejs-sandbox",
+            "score": 11.9675,
+            "doc_length": 134,
+            "matched_terms": [
+              "draw",
+              "optimize",
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "Set of experiments and extensions to THREE.js."
+          },
+          {
+            "rank": 4,
+            "repo_id": 1498438986,
+            "full_name": "Blu3Plus87/godot-4-4",
+            "score": 11.8673,
+            "doc_length": 439,
+            "matched_terms": [
+              "batching",
+              "calls",
+              "draw"
+            ],
+            "relevant": 0,
+            "description": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and expo"
+          },
+          {
+            "rank": 5,
+            "repo_id": 89869072,
+            "full_name": "houmain/gpupad",
+            "score": 11.3309,
+            "doc_length": 565,
+            "matched_terms": [
+              "calls",
+              "draw",
+              "shaders"
+            ],
+            "relevant": 0,
+            "description": "A flexible GLSL and HLSL shader editor and IDE."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q04",
+      "query_text": "C++ memory management game engine",
+      "ap_tfidf": 0.236156,
+      "ap_bm25": 0.656866,
+      "delta_bm25_minus_tfidf": 0.42071,
+      "winner": "bm25",
+      "num_relevant": 8,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 105180231,
+            "full_name": "tomlooman/SimpleFPSTemplate",
+            "score": 0.446,
+            "doc_length": 68,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game"
+            ],
+            "relevant": 0,
+            "description": "Simple C++ FPS Template for Unreal Engine"
+          },
+          {
+            "rank": 2,
+            "repo_id": 32591102,
+            "full_name": "tomlooman/EpicSurvivalGame",
+            "score": 0.3772,
+            "doc_length": 157,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game"
+            ],
+            "relevant": 0,
+            "description": "Third-person Survival Game for Unreal Engine (Sample Project)"
+          },
+          {
+            "rank": 3,
+            "repo_id": 19118434,
+            "full_name": "morganbengtsson/mos",
+            "score": 0.3574,
+            "doc_length": 153,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management"
+            ],
+            "relevant": 1,
+            "description": "Lightweight game engine."
+          },
+          {
+            "rank": 4,
+            "repo_id": 890417804,
+            "full_name": "strayTrain/SimpleGameplayAbilitySystem",
+            "score": 0.3138,
+            "doc_length": 72,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game"
+            ],
+            "relevant": 0,
+            "description": "SimpleGAS is an Unreal Engine plugin which provides a streamlined alternative to Epic's Gameplay Ability System"
+          },
+          {
+            "rank": 5,
+            "repo_id": 272471242,
+            "full_name": "nxrighthere/UnrealCLR",
+            "score": 0.3002,
+            "doc_length": 702,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ],
+            "relevant": 1,
+            "description": "Unreal Engine .NET 6 integration"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 272471242,
+            "full_name": "nxrighthere/UnrealCLR",
+            "score": 11.864,
+            "doc_length": 702,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ],
+            "relevant": 1,
+            "description": "Unreal Engine .NET 6 integration"
+          },
+          {
+            "rank": 2,
+            "repo_id": 147021312,
+            "full_name": "raizam/gamedev_libraries",
+            "score": 10.9539,
+            "doc_length": 1628,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ],
+            "relevant": 1,
+            "description": "A collection of open source c/c++ libraries for gamedev"
+          },
+          {
+            "rank": 3,
+            "repo_id": 1003776881,
+            "full_name": "manuel5975p/WGVK",
+            "score": 10.212,
+            "doc_length": 293,
+            "matched_terms": [
+              "c++",
+              "management",
+              "memory"
+            ],
+            "relevant": 0,
+            "description": "A self-contained high-performance WebGPU implementation on Vulkan"
+          },
+          {
+            "rank": 4,
+            "repo_id": 630492529,
+            "full_name": "MrRobinOfficial/Guide-UnrealEngine",
+            "score": 10.1596,
+            "doc_length": 16624,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ],
+            "relevant": 1,
+            "description": "This repository is designed to help developers learn how to get started with Unreal Engine and C++."
+          },
+          {
+            "rank": 5,
+            "repo_id": 143963119,
+            "full_name": "ultralight-ux/Ultralight",
+            "score": 10.0659,
+            "doc_length": 512,
+            "matched_terms": [
+              "c++",
+              "engine",
+              "game",
+              "management",
+              "memory"
+            ],
+            "relevant": 1,
+            "description": "Lightweight, high-performance HTML renderer for game and app developers."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q20",
+      "query_text": "deferred rendering PBR post processing shader",
+      "ap_tfidf": 0.117596,
+      "ap_bm25": 0.3875,
+      "delta_bm25_minus_tfidf": 0.269904,
+      "winner": "bm25",
+      "num_relevant": 4,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 59258944,
+            "full_name": "keijiro/KinoMotion",
+            "score": 0.5971,
+            "doc_length": 59,
+            "matched_terms": [
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "Motion blur post-processing effect for Unity"
+          },
+          {
+            "rank": 2,
+            "repo_id": 459493754,
+            "full_name": "rtarun9/Helios",
+            "score": 0.5242,
+            "doc_length": 347,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "DirectX12 Graphics renderer used for implementing rendering techniques such as PBR / IBL, Deferred Shading, SSAO, Bloom, Shadow Mapping, etc"
+          },
+          {
+            "rank": 3,
+            "repo_id": 484150730,
+            "full_name": "yunoda-3DCG/Simple-CRT-Shader",
+            "score": 0.4742,
+            "doc_length": 102,
+            "matched_terms": [
+              "post",
+              "processing",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "Old style television effect for Unity"
+          },
+          {
+            "rank": 4,
+            "repo_id": 444539227,
+            "full_name": "MirzaBeig/Post-Processing-Scan",
+            "score": 0.4637,
+            "doc_length": 160,
+            "matched_terms": [
+              "post",
+              "processing",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "A 3D scan/sonar-like post-processing effect for Unity. Essentially a visualization of a spherical signed distance field (SDF)."
+          },
+          {
+            "rank": 5,
+            "repo_id": 641642614,
+            "full_name": "MirzaBeig/Post-Processing-Wireframe-Outlines",
+            "score": 0.4542,
+            "doc_length": 109,
+            "matched_terms": [
+              "post",
+              "processing",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "A simple post-processing outline effect that uses depth-based edge detection."
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 459493754,
+            "full_name": "rtarun9/Helios",
+            "score": 24.9885,
+            "doc_length": 347,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "DirectX12 Graphics renderer used for implementing rendering techniques such as PBR / IBL, Deferred Shading, SSAO, Bloom, Shadow Mapping, etc"
+          },
+          {
+            "rank": 2,
+            "repo_id": 63982500,
+            "full_name": "htmlboss/OpenGL-Renderer",
+            "score": 21.2688,
+            "doc_length": 214,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 0,
+            "description": "Modern OpenGL renderer written in C++17"
+          },
+          {
+            "rank": 3,
+            "repo_id": 53746957,
+            "full_name": "JoshuaSenouf/gl-engine",
+            "score": 20.888,
+            "doc_length": 331,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering"
+            ],
+            "relevant": 0,
+            "description": "Rendering Engine using C++ and OpenGL"
+          },
+          {
+            "rank": 4,
+            "repo_id": 84652338,
+            "full_name": "polymonster/pmtech",
+            "score": 20.405,
+            "doc_length": 247,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "processing",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 1,
+            "description": "Lightweight, multi-platform, data-oriented game engine."
+          },
+          {
+            "rank": 5,
+            "repo_id": 147511824,
+            "full_name": "Angelo1211/HybridRenderingEngine",
+            "score": 18.6811,
+            "doc_length": 903,
+            "matched_terms": [
+              "deferred",
+              "pbr",
+              "post",
+              "rendering",
+              "shader"
+            ],
+            "relevant": 1,
+            "description": "Clustered Forward/Deferred renderer with Physically Based Shading, Image Based Lighting and a whole lot of OpenGL."
+          }
+        ]
+      }
+    }
+  ],
+  "largest_tfidf_wins": [
+    {
+      "query_id": "q01",
+      "query_text": "How to implement Object Pooling in Unity?",
+      "ap_tfidf": 1.0,
+      "ap_bm25": 0.107143,
+      "delta_bm25_minus_tfidf": -0.892857,
+      "winner": "tfidf",
+      "num_relevant": 2,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 633207270,
+            "full_name": "JanSeliv/PoolManager",
+            "score": 0.3053,
+            "doc_length": 261,
+            "matched_terms": [
+              "object",
+              "pooling"
+            ],
+            "relevant": 1,
+            "description": "Open-source plugin that helps reuse objects in UE5.7"
+          },
+          {
+            "rank": 2,
+            "repo_id": 102166559,
+            "full_name": "keijiro/ProceduralMotionTrack",
+            "score": 0.3016,
+            "doc_length": 85,
+            "matched_terms": [
+              "object",
+              "unity"
+            ],
+            "relevant": 1,
+            "description": "Simple procedural motion with Unity Timeline."
+          },
+          {
+            "rank": 3,
+            "repo_id": 103733805,
+            "full_name": "UnityCommunity/UnitySingleton",
+            "score": 0.2877,
+            "doc_length": 185,
+            "matched_terms": [
+              "implement",
+              "object",
+              "unity"
+            ],
+            "relevant": 0,
+            "description": "The best way to implement singleton pattern in Unity."
+          },
+          {
+            "rank": 4,
+            "repo_id": 60031614,
+            "full_name": "EcsRx/ecsrx.unity",
+            "score": 0.2813,
+            "doc_length": 270,
+            "matched_terms": [
+              "implement",
+              "pooling",
+              "unity"
+            ],
+            "relevant": 0,
+            "description": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems."
+          },
+          {
+            "rank": 5,
+            "repo_id": 514702502,
+            "full_name": "bennystarfighter/UnrealEngine-ObjectPool",
+            "score": 0.2693,
+            "doc_length": 493,
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling"
+            ],
+            "relevant": 0,
+            "description": "Unreal engine plugin providing an object pool packaged in a world subsystem for easy use."
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 134061878,
+            "full_name": "Mukarillo/UnityDynamicScrollRect",
+            "score": 14.5156,
+            "doc_length": 335,
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling",
+              "unity"
+            ],
+            "relevant": 0,
+            "description": "An optimized approach to lists with dozens of elements and a Pooling system"
+          },
+          {
+            "rank": 2,
+            "repo_id": 514702502,
+            "full_name": "bennystarfighter/UnrealEngine-ObjectPool",
+            "score": 13.5259,
+            "doc_length": 493,
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling"
+            ],
+            "relevant": 0,
+            "description": "Unreal engine plugin providing an object pool packaged in a world subsystem for easy use."
+          },
+          {
+            "rank": 3,
+            "repo_id": 468841487,
+            "full_name": "LibraStack/Match3-SDK",
+            "score": 13.361,
+            "doc_length": 598,
+            "matched_terms": [
+              "implement",
+              "object",
+              "pooling",
+              "unity"
+            ],
+            "relevant": 0,
+            "description": "SDK for creating Match 3 games"
+          },
+          {
+            "rank": 4,
+            "repo_id": 60031614,
+            "full_name": "EcsRx/ecsrx.unity",
+            "score": 13.0102,
+            "doc_length": 270,
+            "matched_terms": [
+              "implement",
+              "pooling",
+              "unity"
+            ],
+            "relevant": 0,
+            "description": "A simple framework for unity using the ECS paradigm but with unirx for fully reactive systems."
+          },
+          {
+            "rank": 5,
+            "repo_id": 102653337,
+            "full_name": "EcsRx/ecsrx",
+            "score": 12.9475,
+            "doc_length": 369,
+            "matched_terms": [
+              "implement",
+              "pooling",
+              "unity"
+            ],
+            "relevant": 0,
+            "description": "A reactive take on the ECS pattern for .net game developers"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q02",
+      "query_text": "A* pathfinding in Godot",
+      "ap_tfidf": 0.718254,
+      "ap_bm25": 0.362931,
+      "delta_bm25_minus_tfidf": -0.355323,
+      "winner": "tfidf",
+      "num_relevant": 4,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 99032606,
+            "full_name": "roy-t/AStar",
+            "score": 0.2867,
+            "doc_length": 324,
+            "matched_terms": [
+              "a*",
+              "pathfinding"
+            ],
+            "relevant": 1,
+            "description": "A fast 2D path finding library based on the A* algorithm. Works with both grids and graphs. Supports any .NET variant that supports .NETStan"
+          },
+          {
+            "rank": 2,
+            "repo_id": 226368168,
+            "full_name": "GDQuest/godot-steering-ai-framework",
+            "score": 0.2795,
+            "doc_length": 329,
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ],
+            "relevant": 1,
+            "description": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D."
+          },
+          {
+            "rank": 3,
+            "repo_id": 195289778,
+            "full_name": "ramaureirac/godot-tactical-rpg",
+            "score": 0.2656,
+            "doc_length": 271,
+            "matched_terms": [
+              "godot",
+              "pathfinding"
+            ],
+            "relevant": 0,
+            "description": "A tactical role-playing game demo for the Godot Engine"
+          },
+          {
+            "rank": 4,
+            "repo_id": 290020014,
+            "full_name": "gdquest-demos/godot-2d-builder",
+            "score": 0.2641,
+            "doc_length": 46,
+            "matched_terms": [
+              "godot"
+            ],
+            "relevant": 0,
+            "description": "A simulation game demo made in Godot and inspired by Factorio."
+          },
+          {
+            "rank": 5,
+            "repo_id": 184327208,
+            "full_name": "godot-extended-libraries/godot-realistic-water",
+            "score": 0.2559,
+            "doc_length": 60,
+            "matched_terms": [
+              "godot"
+            ],
+            "relevant": 0,
+            "description": "Godot - Realistic Water Shader"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 99032606,
+            "full_name": "roy-t/AStar",
+            "score": 16.2693,
+            "doc_length": 324,
+            "matched_terms": [
+              "a*",
+              "pathfinding"
+            ],
+            "relevant": 1,
+            "description": "A fast 2D path finding library based on the A* algorithm. Works with both grids and graphs. Supports any .NET variant that supports .NETStan"
+          },
+          {
+            "rank": 2,
+            "repo_id": 613697580,
+            "full_name": "ikpil/DotRecast",
+            "score": 15.6888,
+            "doc_length": 311,
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ],
+            "relevant": 0,
+            "description": "DotRecast - a C# port of Recast & Detour, Industry-standard navigation mesh toolset for .NET, Unity3D, games, servers"
+          },
+          {
+            "rank": 3,
+            "repo_id": 186104718,
+            "full_name": "Habrador/Self-driving-vehicle",
+            "score": 15.5844,
+            "doc_length": 272,
+            "matched_terms": [
+              "a*",
+              "pathfinding"
+            ],
+            "relevant": 0,
+            "description": "Simulation of path planning for self-driving vehicles in Unity. This is also an implementation of the Hybrid A* pathfinding algorithm which "
+          },
+          {
+            "rank": 4,
+            "repo_id": 135931023,
+            "full_name": "romlok/godot-gdhexgrid",
+            "score": 14.6927,
+            "doc_length": 714,
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ],
+            "relevant": 0,
+            "description": "A GDScript hexagonal grid implementation for Godot."
+          },
+          {
+            "rank": 5,
+            "repo_id": 226368168,
+            "full_name": "GDQuest/godot-steering-ai-framework",
+            "score": 14.2004,
+            "doc_length": 329,
+            "matched_terms": [
+              "a*",
+              "godot",
+              "pathfinding"
+            ],
+            "relevant": 1,
+            "description": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D."
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "q07",
+      "query_text": "Godot 4.0 2D pixel art platformer",
+      "ap_tfidf": 0.730952,
+      "ap_bm25": 0.38381,
+      "delta_bm25_minus_tfidf": -0.347143,
+      "winner": "tfidf",
+      "num_relevant": 5,
+      "top_results": {
+        "tfidf": [
+          {
+            "rank": 1,
+            "repo_id": 412913066,
+            "full_name": "HarmonyHoney/ROTA",
+            "score": 0.6036,
+            "doc_length": 84,
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "platformer"
+            ],
+            "relevant": 1,
+            "description": "Godot 3.6.1 / ROTA: Bend Gravity / Gravity Bending Block Puzzle Platformer Game"
+          },
+          {
+            "rank": 2,
+            "repo_id": 202851729,
+            "full_name": "gdquest-demos/godot-3-beginner-2d-platformer",
+            "score": 0.5354,
+            "doc_length": 199,
+            "matched_terms": [
+              "2d",
+              "godot",
+              "platformer"
+            ],
+            "relevant": 1,
+            "description": "Learn to create a 2d platform game with the Godot game engine. This is a beginner programming tutorial."
+          },
+          {
+            "rank": 3,
+            "repo_id": 139566372,
+            "full_name": "Brackeys/2D-Character-Controller",
+            "score": 0.5043,
+            "doc_length": 51,
+            "matched_terms": [
+              "2d",
+              "platformer"
+            ],
+            "relevant": 0,
+            "description": "Free 2D Character Controller for Unity."
+          },
+          {
+            "rank": 4,
+            "repo_id": 290020014,
+            "full_name": "gdquest-demos/godot-2d-builder",
+            "score": 0.4285,
+            "doc_length": 46,
+            "matched_terms": [
+              "2d",
+              "godot"
+            ],
+            "relevant": 1,
+            "description": "A simulation game demo made in Godot and inspired by Factorio."
+          },
+          {
+            "rank": 5,
+            "repo_id": 30558960,
+            "full_name": "cmilr/Unity2D-Components",
+            "score": 0.4185,
+            "doc_length": 137,
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel",
+              "platformer"
+            ],
+            "relevant": 0,
+            "description": "A constantly evolving array of Unity C# components for 2D games, including classes for pixel art cameras, events & messaging, saving & loadi"
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "repo_id": 412913066,
+            "full_name": "HarmonyHoney/ROTA",
+            "score": 17.8295,
+            "doc_length": 84,
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "platformer"
+            ],
+            "relevant": 1,
+            "description": "Godot 3.6.1 / ROTA: Bend Gravity / Gravity Bending Block Puzzle Platformer Game"
+          },
+          {
+            "rank": 2,
+            "repo_id": 1305746024,
+            "full_name": "TMHSDigital/Free-Game-Dev-Assets",
+            "score": 17.4784,
+            "doc_length": 1071,
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel",
+              "platformer"
+            ],
+            "relevant": 0,
+            "description": "Curated catalog of free, commercially usable game assets, libraries and tools. Each licence recorded from its source with the date it was re"
+          },
+          {
+            "rank": 3,
+            "repo_id": 30558960,
+            "full_name": "cmilr/Unity2D-Components",
+            "score": 16.8425,
+            "doc_length": 137,
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel",
+              "platformer"
+            ],
+            "relevant": 0,
+            "description": "A constantly evolving array of Unity C# components for 2D games, including classes for pixel art cameras, events & messaging, saving & loadi"
+          },
+          {
+            "rank": 4,
+            "repo_id": 202983854,
+            "full_name": "Orama-Interactive/Pixelorama",
+            "score": 15.4955,
+            "doc_length": 483,
+            "matched_terms": [
+              "2d",
+              "art",
+              "godot",
+              "pixel"
+            ],
+            "relevant": 0,
+            "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tile"
+          },
+          {
+            "rank": 5,
+            "repo_id": 268041492,
+            "full_name": "Walkator/Kailius",
+            "score": 15.202,
+            "doc_length": 183,
+            "matched_terms": [
+              "2d",
+              "art",
+              "pixel",
+              "platformer"
+            ],
+            "relevant": 0,
+            "description": "2D Platform Game developed in Unity for Android, Windows, and Linux. Kailius is inspired by the early RPGs, featuring PixelArt aesthetics (8"
+          }
+        ]
+      }
+    }
+  ],
+  "avgdl": 596.3385
+}
